@@ -33,7 +33,7 @@ The plugin contains only Markdown, JSON and an icon, with no executable code. Cl
 ## Data and privacy
 
 - The plugin has **no server of its own** and sends data nowhere except through the tools Claude already has.
-- It uses Claude's **web search and web fetch** to read public job listings and employer careers pages. If the user has a job-search connector (such as Indeed) connected, it may use that too.
+- It uses Claude's **web search and web fetch** to read public job listings and employer careers pages. If the user has connected a job-search connector themselves (such as Indeed), it may send search terms to that service too. Searches contain only job types, areas and dates, **never** the student's name, contact details or CV.
 - The student's CV and profile are processed in the Claude conversation. Generated files (the profile, CVs) are created in Claude's file workspace and given to the student. The plugin does not store them anywhere else.
 - The skill never asks for or records PPS numbers, passport or IRP numbers, date of birth, full address or photos.
 - The plugin bundles no scripts or programs and makes no network requests of its own.
