@@ -7,6 +7,7 @@ The profile file is the student's single saved record: preferences, permission d
 2. Profile file format
 3. Job record format
 4. Application statuses
+5. Checking a profile file
 
 ---
 
@@ -129,7 +130,7 @@ Field notes:
 - `permission.stamp`: one of `"2"`, `"2A"`, `"1G"`, `"4"`, `"EU"`, `"EEA"`, `"UK"`, `"Swiss"`, `"Irish"`, or free text for anything else (the hours script will then refuse to guess).
 - `permission.ppsn_status`: `"have"`, `"applied"` or `"not_yet"`. Never store the number itself.
 - `experience[].employer_context`: a short explanation of an overseas employer that an Irish recruiter won't know ("family-run grocery shop, 6 staff"). It makes overseas experience easy to understand on the CV.
-- Do not add fields for PPSN, passport or IRP numbers, date of birth, street address, nationality or photo. `profile_tool.py validate` warns if any of these appear.
+- Do not add fields for PPSN, passport or IRP numbers, date of birth, street address, nationality or photo. The checks in §5 catch any that slip in.
 
 ---
 
@@ -169,4 +170,18 @@ Use this shape for every job found in a search, whether it's shown in the shortl
 
 `shortlisted` → `cv_ready` → `applied` → `interview` → `offer` / `rejected` / `no_reply` / `withdrawn`
 
-Use `profile_tool.py track` to add a job or change its status. It updates `status_history` and `updated_at` automatically. If a job has been `applied` for 14+ days with no change, suggest a short polite follow-up, or marking it `no_reply` and moving on.
+To add a job, append its job record to `applications` with `status: shortlisted` and a `status_history` entry `{date, status}`. To change a status, update `status` and append to `status_history`. Every time the file changes, set `updated_at` to today. If a job has been `applied` for 14+ days with no change, suggest a short polite follow-up, or marking it `no_reply` and moving on.
+
+---
+
+## 5. Checking a profile file
+
+Each time you open or save a profile, check it by reading the JSON:
+- **Shape:** it parses as JSON and has `student`, `permission`, `preferences`, `experience`, `education` and `applications`.
+- **Needed for the CV:** `student.name`, and an email or phone. If one is missing, ask.
+- **Needed for the search:** `student.home_area`, `permission.stamp`, `preferences.job_types` and `preferences.max_travel.minutes`. If one is missing, ask.
+- **IRP expiry:** if `permission.irp_expiry` is in the past or within about 2 months, remind the student once.
+- **Sensitive data:** look for any field or text holding a PPS number (7 digits and 1–2 letters), a passport or IRP number, a date of birth, a street address, nationality or a photo. Remove it, and tell the student in one line why.
+- **Tracker:** statuses use only the values in §4, `id`s are unique, and stale `applied` items get flagged.
+
+For the student's summary, write 4–6 short lines: who they are and what they study, where they live and how far they'll travel, their stamp and current hours, what they want and when they're free, and a count of tracker items by status.

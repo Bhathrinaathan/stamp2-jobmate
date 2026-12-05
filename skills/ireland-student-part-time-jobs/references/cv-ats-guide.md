@@ -1,11 +1,11 @@
 # Irish-standard, ATS-safe CVs for part-time roles
 
-An ATS (applicant tracking system) is the software that reads and filters CVs before a person sees them. Indeed Apply, Workday, SuccessFactors, Workable, Rezoomo and Recruitee are all common in Ireland. A CV that the ATS reads cleanly and that uses the ad's own words gets seen. A two-column CV with icons often arrives as scrambled text. The builders produce the safe layout, so the work here is **choosing the template and writing the content**.
+An ATS (applicant tracking system) is the software that reads and filters CVs before a person sees them. Indeed Apply, Workday, SuccessFactors, Workable, Rezoomo and Recruitee are all common in Ireland. A CV that the ATS reads cleanly and that uses the ad's own words gets seen. A two-column CV with icons often arrives as scrambled text. The layouts in `cv-templates.md` are built to be ATS-safe, so the work here is **choosing the template and writing the content**.
 
 ## Contents
 1. The Irish CV standard (what careers services say)
 2. The five templates and how to choose
-3. ATS rules (what the builders handle and what you handle)
+3. ATS rules and the ATS self-check
 4. Tailoring method, step by step
 5. Writing strong bullets, including from overseas or little experience
 6. CV JSON format
@@ -29,7 +29,7 @@ This summarises guidance from Irish university careers services (TCD, DCU, UCC, 
 
 ## 2. The five templates and how to choose
 
-All five are single-column and ATS-safe, with the same header (name, target title, contact line, right to work, availability). They differ in **section order** (what the recruiter reads first), heading wording and accent colour. Examples with `XXXX` placeholders are in `assets/templates/<name>.json`. Run `build_cv.py --list-templates` for the list.
+All five are single-column and ATS-safe, with the same header (name, target title, contact line, right to work, availability). They differ in **section order** (what the recruiter reads first), heading wording and accent colour. Examples with `XXXX` placeholders are in `assets/templates/<name>.json`. The exact layout of each template (colours, fonts, heading names, Word and LaTeX specifications) is in `cv-templates.md`.
 
 | Template | Section order after the header | Choose it when |
 |---|---|---|
@@ -41,9 +41,9 @@ All five are single-column and ATS-safe, with the same header (name, target titl
 
 If two fit, pick by the ad: the template that puts the ad's must-haves highest wins. Tell the student which template you used and why, in one line, and offer another if they prefer.
 
-## 3. ATS rules
+## 3. ATS rules and the ATS self-check
 
-The builders handle structure:
+The layout in `cv-templates.md` takes care of structure:
 - a single column with no tables, text boxes, columns, images, icons or skill bars
 - contact details in the body, not the page header or footer
 - standard section headings, real bullets, standard fonts (Calibri/Arial in Word, Helvetica-style in LaTeX)
@@ -56,7 +56,20 @@ You handle the content:
 - **Set `target_title` to the employer's own job title** ("Customer Assistant", not "Retail Sales Assistant"). Many ATS match on it.
 - **Upload format:** .docx is the safest. Send a PDF if the ad asks for one or the student prefers it.
 - **File name:** `Firstname-Lastname-CV-Employer.docx`.
-- `ats_check.py` flags leftover `XXXX` placeholders. Never send a CV that still has them.
+- Never send a CV that still has `XXXX` placeholders.
+
+### ATS self-check (run it on every finished CV before delivering)
+
+Read the CV's text the way an ATS would, for example by extracting the text from the .docx or PDF, and check:
+1. **Structure:** no tables, text boxes, columns or images. Nothing in the page header or footer. The text comes out in reading order.
+2. **Contact:** the name, an email and a phone number are in the body text.
+3. **Placeholders:** no `XXXX`, `8X XXX XXXX` or `xxxx@` remains.
+4. **Personal data:** no date of birth or age, marital status, nationality line, PPS, passport or IRP number, or photo.
+5. **Essentials:** a right-to-work line, and an availability line if the ad mentions shifts (weekends, evenings, early mornings).
+6. **Length:** 1–2 A4 pages (roughly 450 words a page).
+7. **Keyword coverage:** list the ad's key terms (skills, certificates, tools, shift words and the job title) and mark each one *in the CV* or *missing*. Coverage is the number found divided by the number listed. Treat acronyms and plain terms as matching ("HACCP" and "food safety").
+
+Report the coverage and the missing terms to the student in one or two lines. Add a missing term **only if it's true for the student**. Otherwise it's a gap to mention, with a quick way to close it.
 
 ## 4. Tailoring method
 
@@ -69,7 +82,7 @@ You handle the content:
 5. **Key skills (6–10)** in the ad's language where true, most important first. For `skills-first`, write 4–6 `skill_highlights`, each with one line of proof.
 6. **Experience:** keep the 2–4 bullets per role most relevant to this ad. Re-order and re-word; never add duties that didn't happen.
 7. **Gaps:** say what's missing and how to close it quickly: online HACCP Level 1, Manual Handling (half a day), barista basics, First Aid, starting Garda vetting, QQI Level 5 modules. A gap can go in the cover note ("currently completing HACCP Level 1").
-8. **Build, then check** with `ats_check.py`. A lower score with honest content beats a perfect score with invented content.
+8. **Build the files** following `cv-templates.md`, **then run the ATS self-check** in §3. A lower score with honest content beats a perfect score with invented content.
 
 ## 5. Writing strong bullets
 
@@ -88,7 +101,7 @@ Verbs: served, handled, prepared, restocked, organised, trained, resolved, opene
 
 **Little or no paid experience:** use the `first-job` template and lead with transferable evidence: family business work, volunteering, society roles (a treasurer handles cash; an event organiser works under pressure), group projects, sports teams and languages.
 
-## 6. CV JSON format (input for both builders)
+## 6. CV JSON format (the content you write before building the files)
 
 ```json
 {
@@ -112,19 +125,15 @@ Verbs: served, handled, prepared, restocked, organised, trained, resolved, opene
 }
 ```
 
-- Fill only the sections the chosen template uses. Empty sections are skipped automatically.
+- Fill only the sections the chosen template uses, and skip empty sections when building.
 - Dates: `YYYY-MM`, `YYYY` or `"present"`; any other text passes through unchanged (`"Expected Aug 2027"`).
 - `summary` is accepted as an old name for `profile`.
 
 ## 7. Outputs: Word, PDF and LaTeX
 
-For every tailored CV, produce all of these:
-```
-python3 scripts/build_cv.py cv.json --out Firstname-Lastname-CV-Employer.docx --pdf
-python3 scripts/build_cv_latex.py cv.json --out Firstname-Lastname-CV-Employer.tex --pdf
-```
+For every tailored CV, produce all three, following the specifications and LaTeX template in `cv-templates.md`:
 - **.docx**: the file to upload to most application forms and ATS.
-- **.pdf** (from the Word file): for "upload PDF" forms and printing walk-in copies. If the LaTeX builder also compiles, its PDF is saved as `...-latex.pdf`, which is useful for students who prefer that look.
+- **.pdf** (from the Word file): for "upload PDF" forms and printing walk-in copies. If you also compile the LaTeX, name that PDF `...-latex.pdf` so it doesn't overwrite the Word-built one.
 - **.tex (LaTeX source)**: for students who keep their CV in LaTeX or Overleaf. It uses only standard packages and compiles with pdfLaTeX unchanged (XeLaTeX also works). Deliver the .tex file **and** paste its source in a code block in the reply, so the student can copy it straight into Overleaf. Skip the paste only if the student says they don't want it.
 
 ## 8. Cover note (when the application asks for one)
@@ -141,11 +150,11 @@ No clichés ("I am writing to express my interest…"), and don't repeat the CV.
 
 Ad: *"Part-time Retail Assistant, 16 hrs/week, weekends essential. Cash handling, stock replenishment, excellent customer service. HACCP an advantage for the deli counter."*
 
-Before (generic): `Teamwork, Communication, MS Office, Leadership, Python`
+Before (generic): `Teamwork, Communication, MS Office, Leadership, Data analysis`
 
 After (tailored, all true for this student):
 ```
 Key Skills: Customer service · Cash handling and till reconciliation · Stock replenishment
 and rotation · Visual merchandising · HACCP Level 1 (food safety) · Weekend availability
 ```
-Python and leadership weren't dropped because they're bad. They just don't help with *this* screener, and they stay in the profile for other applications.
+Data analysis and leadership weren't dropped because they're bad. They just don't help with *this* screener, and they stay in the profile for other applications.

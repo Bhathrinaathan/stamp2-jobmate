@@ -1,7 +1,7 @@
 {
   "name": "stamp2-jobmate",
   "displayName": "Stamp2 JobMate: Part-time jobs and CVs for international students in Ireland",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Helps international students in Ireland find part-time jobs that fit Stamp 2 work-hour rules, and writes Irish-standard, ATS-friendly CVs (Word, PDF and LaTeX) tailored to each job.",
   "author": {
     "name": "Bhathrinaathan",

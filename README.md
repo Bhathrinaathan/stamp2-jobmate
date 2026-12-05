@@ -6,7 +6,7 @@ Stamp2 JobMate is a Claude plugin for international students in Ireland who want
 ## What it does
 
 - **Saves a student profile.** Claude asks for the student's CV, home area, travel limit, job types, availability, experience, languages and immigration stamp. It saves them as a profile file the student keeps and reattaches next time. The file also tracks applications (shortlisted, applied, interview, offer).
-- **Checks the work-hour rules.** For Stamp 2, that's 20 hours a week in term and 40 hours a week from 1 June to 30 September and from 15 December to 15 January, across all jobs combined. It also covers Stamp 1G, 2A and 4 and EU/EEA students. A bundled script works out the weekly cap for any date range.
+- **Checks the work-hour rules.** For Stamp 2, that's 20 hours a week in term and 40 hours a week from 1 June to 30 September and from 15 December to 15 January, across all jobs combined. It also covers Stamp 1G, 2A and 4 and EU/EEA students. It works out the weekly cap week by week for any date range.
 - **Searches for real jobs.** It uses Irish job boards, employer careers pages (about 90 employers across 17 sectors) and local sources by city and area: college job portals and shopping-centre job pages in Dublin, Cork, Galway, Limerick, the South-East and other towns.
 - **Screens and ranks the results.** It removes jobs that break the hour limits, self-employed work (for example, delivery-app riding) and ads with scam red flags, then ranks the rest by fit and commute.
 - **Writes tailored CVs.** There are five Irish-standard templates: Classic, Skills-First, First Job, Hospitality and Care. It includes a keyword checker that compares the CV with the job ad and never adds skills the student doesn't have.
@@ -19,15 +19,16 @@ Install the plugin, then start a chat with something like:
 - "Any new part-time jobs near Cork city for me?" (attach your saved profile file)
 - "Tailor my CV for this Lidl customer assistant ad."
 
-It works in Claude chat, Cowork and Claude Code. Code execution and file creation must be turned on in Claude's settings, because the skill runs small Python scripts to build documents.
+It works in Claude chat, Cowork and Claude Code. Code execution and file creation must be turned on in Claude's settings, so Claude can create the profile file and the Word, PDF and LaTeX CVs.
 
 ## What's inside
 
 One skill, `skills/ireland-student-part-time-jobs`, contains:
 - `SKILL.md`: the workflow
-- `references/`: work-permission rules, job sources by city, employers by sector, the CV and ATS guide, red flags and rights, and the profile format
-- `scripts/`: the hours checker, profile tool, Word CV builder, LaTeX CV builder and ATS keyword checker (plain Python, readable source)
-- `assets/`: a profile template and five example CVs with `XXXX` placeholders
+- `references/`: work-permission rules, job sources by city, employers by sector, the CV and ATS guide, CV template specifications (Word layout and LaTeX template), red flags and rights, and the profile format
+- `assets/`: a profile template and five example CVs (JSON) with `XXXX` placeholders
+
+The plugin contains only Markdown, JSON and an icon, with no executable code. Claude creates the documents itself in its own file workspace.
 
 ## Data and privacy
 
@@ -35,7 +36,7 @@ One skill, `skills/ireland-student-part-time-jobs`, contains:
 - It uses Claude's **web search and web fetch** to read public job listings and employer careers pages. If the user has a job-search connector (such as Indeed) connected, it may use that too.
 - The student's CV and profile are processed in the Claude conversation. Generated files (the profile, CVs) are created in Claude's file workspace and given to the student. The plugin does not store them anywhere else.
 - The skill never asks for or records PPS numbers, passport or IRP numbers, date of birth, full address or photos.
-- The bundled scripts only read and write local files. They make no network requests.
+- The plugin bundles no scripts or programs and makes no network requests of its own.
 
 ## Important
 

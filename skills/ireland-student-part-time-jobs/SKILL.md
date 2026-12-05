@@ -22,24 +22,19 @@ Most students hold **Stamp 2**: up to 20 hours a week during term and up to 40 h
 | `references/job-sources.md` | Before searching for jobs: search order, what each site allows, query recipes |
 | `references/sources-by-location.md` | Searching a specific city or area: national boards, Indeed link patterns, college job portals, shopping-centre jobs pages and local sources for Dublin (by area), Cork, Galway, Limerick, the South-East and other towns |
 | `references/employers-by-sector.md` | Searching a job type: the main part-time employers in 17 sectors with their careers links, plus what's not allowed on Stamp 2 |
-| `references/cv-ats-guide.md` | Before writing or tailoring a CV or cover note: Irish CV standard, the five templates, the JSON format, outputs |
+| `references/cv-ats-guide.md` | Before writing or tailoring a CV or cover note: the Irish CV standard, choosing a template, the ATS self-check, the JSON format, outputs |
 | `references/red-flags-and-rights.md` | Screening jobs, or the student asks about pay or a suspicious ad |
-| `scripts/check_hours.py` | Every search: works out the student's weekly cap for the dates involved |
-| `scripts/profile_tool.py` | Validating, summarising or updating the profile and the application tracker |
-| `scripts/build_cv.py` | Turning CV content (JSON) into an ATS-safe A4 .docx (and a PDF), in one of five templates |
-| `scripts/build_cv_latex.py` | Turning the same JSON into LaTeX source (.tex) in the same template, and compiling a PDF if pdflatex exists |
-| `scripts/cv_templates.py` | Shared template definitions (used by both builders; no need to run it) |
-| `scripts/ats_check.py` | Checking a built CV against the job description before delivering it |
+| `references/cv-templates.md` | Building the CV files: the five templates' layouts, the Word specification, PDF conversion and the LaTeX template |
 | `assets/profile_template.json` | Starting point for a new profile |
 | `assets/templates/*.json` | Complete example CVs for each template (classic, skills-first, first-job, hospitality, care), with `XXXX` placeholders |
 
-Run the scripts with `python3 <this skill's folder>/scripts/<name>.py --help` to see their options. Save every file meant for the student in the place where this environment delivers files (on claude.ai that is `/mnt/user-data/outputs/`), then present or attach it.
+This skill ships only instructions and examples, with no executable code. When a step needs a file (the profile, the Word CV, the PDF or the LaTeX source), create it yourself in the code-execution environment, following the specifications in the references. Save every file meant for the student in the place where this environment delivers files (on claude.ai that is `/mnt/user-data/outputs/`), then present or attach it.
 
 ## The workflow
 
 ### Step 1: Find or start the profile
 
-Look for an attached profile file (any `*job-profile*.json`) or one already in this conversation. If there is one, copy it into the folder where you deliver files and work on the copy, not the uploaded original. Run `profile_tool.py validate`, then `profile_tool.py summary`. Show the student a two- or three-line summary and ask what has changed: new area, new hours, new experience, a new stamp. Then skip to Step 3.
+Look for an attached profile file (any `*job-profile*.json`) or one already in this conversation. If there is one, copy it into the folder where you deliver files and work on the copy, not the uploaded original. Check it as described in `references/profile-schema.md` §5, then write the short summary described there. Show the student a two- or three-line summary and ask what has changed: new area, new hours, new experience, a new stamp. Then skip to Step 3.
 
 With no profile, do the intake. Ask for their current CV first (upload or paste). It usually answers half the questions, and you only ask about the gaps. Then ask the rest in two or three short rounds, not one long form. Use multiple-choice questions where the interface supports them (stamp, job types, travel time, availability). The full question list and the reasons for each question are in `references/profile-schema.md`. The essentials:
 
@@ -54,19 +49,19 @@ Never ask for or record a PPSN, a passport or IRP number, a date of birth, a ful
 
 ### Step 2: Save the profile file
 
-Build the profile from `assets/profile_template.json`. Fill it from the intake and the CV, with experience, education and skills written out in full. The profile is the master copy every tailored CV is built from. Name it `<firstname>-job-profile.json`. Run `profile_tool.py validate` on it, then deliver it with this note: *"Keep this file. Next time, attach it and say 'any new jobs?' or 'tailor my CV for this ad', and I'll pick up where we left off."*
+Build the profile from `assets/profile_template.json`. Fill it from the intake and the CV, with experience, education and skills written out in full. The profile is the master copy every tailored CV is built from. Name it `<firstname>-job-profile.json`. Check it (`profile-schema.md` §5), then deliver it with this note: *"Keep this file. Next time, attach it and say 'any new jobs?' or 'tailor my CV for this ad', and I'll pick up where we left off."*
 
 Re-save and re-deliver the profile at the end of any session where it changed, such as new preferences or tracker updates. An out-of-date profile is the main thing that makes the next session worse.
 
 ### Step 3: Work out the student's weekly limit
 
-Run `check_hours.py` with the student's stamp, today's date and their existing job hours (add `--start/--end` when the search is for a specific period, like Christmas or summer). It reports:
+Work out the cap with the method and worked examples in `references/stamp-rules.md` §1a, using the student's stamp, today's date and their existing job hours. Use a date range when the search is for a specific period, like Christmas or summer. Find:
 
-- the weekly cap that applies now and when it next changes
+- the weekly cap that applies now, and when it next changes
 - the hours left after their current job
-- for a date range, the cap week by week, with weeks that straddle a holiday boundary flagged
+- for a date range, the cap week by week, flagging weeks that straddle a holiday boundary (use the lower cap for those)
 
-Tell the student the result in one sentence, for example: *"Until 14 December you can take up to 20 hrs/week (8 left after your café job). From 15 December to 15 January, it's 40."* If the stamp is not one the script knows, don't guess. Point them to their college's international office or Immigration Service Delivery (`references/stamp-rules.md`).
+Tell the student the result in one sentence, for example: *"Until 14 December you can take up to 20 hrs/week (8 left after your café job). From 15 December to 15 January, it's 40."* If the stamp isn't one the rules file covers, don't guess. Point them to their college's international office or Immigration Service Delivery (`references/stamp-rules.md`).
 
 ### Step 4: Search
 
@@ -115,7 +110,7 @@ Screened out: 7 (3 needed 30+ hrs in term time, 2 were self-employed delivery, 1
 Walk-in options near you: [3–6 businesses with addresses, if found]
 ```
 
-Then ask which numbers to tailor a CV for. Add the chosen jobs to the tracker with status `shortlisted` (`profile_tool.py track`).
+Then ask which numbers to tailor a CV for. Add the chosen jobs to the tracker with status `shortlisted` (`profile-schema.md` §4).
 
 ### Step 7: Tailor the CV
 
@@ -130,10 +125,11 @@ Read `references/cv-ats-guide.md`. For each chosen job:
    - `hospitality`: café, restaurant, bar or hotel roles
    - `care`: healthcare assistant or home care roles
 4. Write the CV content as JSON, starting from `assets/templates/<template>.json`. Write a profile aimed at this role, skills in the ad's own words wherever the student truly has them, and experience bullets chosen and reworded for this job. Include the right-to-work and availability lines, and replace every `XXXX` placeholder with the student's real details from the profile.
-5. Build all three outputs:
-   - `build_cv.py cv.json --out Firstname-Lastname-CV-Employer.docx --pdf` (Word, plus a PDF)
-   - `build_cv_latex.py cv.json --out Firstname-Lastname-CV-Employer.tex --pdf` (LaTeX source; `--pdf` test-compiles it where pdflatex exists, saving `...-latex.pdf` so the Word-built PDF isn't overwritten)
-6. Check it: `ats_check.py --cv <docx> --jd <jd.txt>`. Fix structure warnings and any leftover placeholders. For missing keywords, add each one only if the student really has that skill or experience. Otherwise, list it as a gap and suggest how to close it (for example, a short HACCP or Manual Handling course).
+5. Build all three outputs, following `references/cv-templates.md` exactly:
+   - `Firstname-Lastname-CV-Employer.docx`, using the Word layout specification for the chosen template
+   - a PDF converted from that .docx
+   - `Firstname-Lastname-CV-Employer.tex`, filled from the LaTeX template. If a LaTeX engine is available, test-compile it and save the result as `...-latex.pdf`.
+6. Run the ATS self-check (`cv-ats-guide.md` §3) on the finished CV against the job ad. Fix structure problems and any leftover placeholders. For missing keywords, add each one only if the student really has that skill or experience. Otherwise, list it as a gap and suggest how to close it (for example, a short HACCP or Manual Handling course).
 7. Deliver the files:
    - the .docx (the best upload for most forms and ATS)
    - the PDF built from the Word file
