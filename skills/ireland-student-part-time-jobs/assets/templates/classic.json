@@ -1,0 +1,90 @@
+{
+  "template": "classic",
+  "name": "XXXX XXXX",
+  "target_title": "Retail Sales Assistant",
+  "contact": {
+    "location": "XXXX, Dublin X",
+    "phone": "+353 8X XXX XXXX",
+    "email": "xxxx@xxxx.com",
+    "linkedin": null
+  },
+  "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
+  "availability": "Weekday evenings (Mon, Wed, Fri from 4pm) and weekends. Available to start immediately.",
+  "profile": "Customer-focused postgraduate student with 18 months' experience at a busy fashion retailer, covering till work, cash handling and visual merchandising. Calm at peak times and experienced in opening and closing the store. Looking for 12–16 hours a week of weekend and evening retail work.",
+  "skills": [
+    "Customer service",
+    "Cash handling and till reconciliation",
+    "Stock replenishment and rotation",
+    "Visual merchandising",
+    "Handling customer queries and returns",
+    "HACCP Level 1 (food safety)",
+    "Microsoft Excel"
+  ],
+  "experience": [
+    {
+      "title": "Sales Assistant",
+      "employer": "XXXX Fashion Retail",
+      "employer_context": "Large fashion and homeware chain",
+      "location": "XXXX, XXXX",
+      "start": "2023-06",
+      "end": "2024-12",
+      "bullets": [
+        "Served 80–120 customers a day on the shop floor and at the till, handling cash and card payments",
+        "Balanced the till at close and reported discrepancies to the duty manager",
+        "Replenished and rotated stock from deliveries, keeping shelves full during weekend peaks",
+        "Set up seasonal window and in-store displays following head-office merchandising guides"
+      ]
+    },
+    {
+      "title": "Shop Assistant (family business)",
+      "employer": "XXXX General Store",
+      "employer_context": "Family-run grocery shop, 6 staff",
+      "location": "XXXX, XXXX",
+      "start": "2019",
+      "end": "2023",
+      "bullets": [
+        "Ran the till and opened and closed the shop at weekends",
+        "Checked deliveries against orders and stocked shelves"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "qualification": "MSc XXXX",
+      "institution": "XXXX University",
+      "location": "Dublin",
+      "start": "2026-09",
+      "end": "Expected Aug 2027",
+      "details": []
+    },
+    {
+      "qualification": "Bachelor of Commerce",
+      "institution": "XXXX University",
+      "location": "XXXX, XXXX",
+      "start": "2020",
+      "end": "2023",
+      "details": [
+        "First Class Honours"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HACCP Level 1 (food safety)",
+      "issuer": "Online course",
+      "date": "2026-10"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent, IELTS 7.5"
+    },
+    {
+      "language": "XXXX",
+      "level": "Native"
+    }
+  ],
+  "interests": "Badminton (college club), cooking, photography",
+  "references": "Available on request"
+}

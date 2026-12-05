@@ -1,0 +1,102 @@
+{
+  "template": "skills-first",
+  "name": "XXXX XXXX",
+  "target_title": "Customer Assistant",
+  "contact": {
+    "location": "XXXX, Dublin X",
+    "phone": "+353 8X XXX XXXX",
+    "email": "xxxx@xxxx.com",
+    "linkedin": null
+  },
+  "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
+  "availability": "Saturdays, Sundays and Tuesday/Thursday evenings. Flexible over the Christmas break.",
+  "profile": "Organised and dependable student with two years' front-desk and administration experience, used to handling busy queues, cash and customer queries accurately. Looking for part-time supermarket or retail work with weekend availability.",
+  "skill_highlights": [
+    {
+      "skill": "Customer service",
+      "evidence": "Greeted and helped 40+ visitors and callers a day as front-desk administrator, resolving most queries on the spot"
+    },
+    {
+      "skill": "Cash handling and accuracy",
+      "evidence": "Managed petty cash and checked supplier invoices weekly with no discrepancies over two years"
+    },
+    {
+      "skill": "Working under pressure",
+      "evidence": "Covered reception alone during peak periods and month-end deadlines without delays"
+    },
+    {
+      "skill": "Teamwork and reliability",
+      "evidence": "Trusted to open the office at 8am; never missed a scheduled shift"
+    },
+    {
+      "skill": "Stock and organisation",
+      "evidence": "Ran the office stationery stock: counted, reordered and stored supplies for 30 staff"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Administrative Assistant",
+      "employer": "XXXX Engineering Ltd",
+      "employer_context": "Engineering consultancy, 30 staff",
+      "location": "XXXX, XXXX",
+      "start": "2022-07",
+      "end": "2024-08",
+      "bullets": [
+        "Front desk: welcomed visitors, answered phones and directed queries",
+        "Processed invoices and petty cash; kept records up to date in Excel"
+      ]
+    }
+  ],
+  "volunteering": [
+    {
+      "title": "Volunteer English Tutor",
+      "organisation": "XXXX Community Centre",
+      "location": "XXXX, XXXX",
+      "start": "2021",
+      "end": "2024",
+      "bullets": [
+        "Taught weekly conversation classes to groups of 8–10 adults"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "qualification": "MSc XXXX",
+      "institution": "XXXX University",
+      "location": "Dublin",
+      "start": "2026-09",
+      "end": "Expected Aug 2027",
+      "details": []
+    },
+    {
+      "qualification": "Bachelor of Technology",
+      "institution": "XXXX University",
+      "location": "XXXX, XXXX",
+      "start": "2018",
+      "end": "2022",
+      "details": []
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Manual Handling",
+      "issuer": "XXXX Training",
+      "date": "2026-11"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "XXXX",
+      "level": "Native"
+    },
+    {
+      "language": "XXXX",
+      "level": "Conversational"
+    }
+  ],
+  "references": "Available on request"
+}

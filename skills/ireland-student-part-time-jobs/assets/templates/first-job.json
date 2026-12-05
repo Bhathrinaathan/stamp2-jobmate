@@ -1,0 +1,98 @@
+{
+  "template": "first-job",
+  "name": "XXXX XXXX",
+  "target_title": "Part-time Café / Retail Team Member",
+  "contact": {
+    "location": "XXXX, Cork",
+    "phone": "+353 8X XXX XXXX",
+    "email": "xxxx@xxxx.com",
+    "linkedin": null
+  },
+  "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
+  "availability": "Monday, Wednesday and Friday afternoons; all day Saturday and Sunday",
+  "profile": "First-year undergraduate looking for a first part-time role in a café or shop. Reliable and friendly, with experience handling money and organising events through my college society and volunteering. Quick to learn and comfortable speaking with the public.",
+  "education": [
+    {
+      "qualification": "BSc XXXX (Year 1)",
+      "institution": "XXXX University",
+      "location": "Cork",
+      "start": "2026-09",
+      "end": "Expected May 2030",
+      "details": [
+        "Modules include Business Communication and Introduction to Marketing"
+      ]
+    },
+    {
+      "qualification": "Higher Secondary Certificate",
+      "institution": "XXXX School",
+      "location": "XXXX, XXXX",
+      "start": "2024",
+      "end": "2026",
+      "details": [
+        "Top 10% of class; Student Council member"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Treasurer",
+      "organisation": "XXXX Cultural Society",
+      "location": "XXXX University",
+      "start": "2026-10",
+      "end": "present",
+      "bullets": [
+        "Collect and count ticket money at events for up to 150 guests and record it accurately",
+        "Help set up, serve food and clean up at monthly society events"
+      ]
+    },
+    {
+      "title": "Group project: customer survey",
+      "organisation": "Introduction to Marketing module",
+      "start": "2026-10",
+      "end": "2026-11",
+      "bullets": [
+        "Interviewed 40 shoppers in the city centre with a team of four and presented the findings"
+      ]
+    }
+  ],
+  "volunteering": [
+    {
+      "title": "Volunteer",
+      "organisation": "XXXX Food Bank",
+      "location": "XXXX, XXXX",
+      "start": "2025",
+      "end": "2026",
+      "bullets": [
+        "Sorted donations and packed food parcels every Saturday morning"
+      ]
+    }
+  ],
+  "skills": [
+    "Customer service",
+    "Cash handling",
+    "Teamwork",
+    "Food hygiene (HACCP Level 1)",
+    "Communication",
+    "Punctual and reliable",
+    "Microsoft Office"
+  ],
+  "certifications": [
+    {
+      "name": "HACCP Level 1 (food safety)",
+      "issuer": "Online course",
+      "date": "2026-11"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "XXXX",
+      "level": "Native"
+    }
+  ],
+  "interests": "Football (college team), baking, volunteering",
+  "references": "Available on request"
+}

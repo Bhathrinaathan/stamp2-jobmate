@@ -1,0 +1,88 @@
+{
+  "template": "care",
+  "name": "XXXX XXXX",
+  "target_title": "Healthcare Assistant",
+  "contact": {
+    "location": "XXXX, Dublin X",
+    "phone": "+353 8X XXX XXXX",
+    "email": "xxxx@xxxx.com",
+    "linkedin": null
+  },
+  "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
+  "availability": "Weekends (day and evening shifts) and two weekday evenings; up to 20 hours a week in term",
+  "profile": "Caring and dependable Healthcare Assistant with a QQI Level 5 award in Healthcare Support and hands-on placement experience in a nursing home. Experienced in personal care, mobility support and dementia-friendly communication. Garda vetted and trained in Manual Handling and Patient Moving & Handling.",
+  "certifications": [
+    "QQI Level 5 Healthcare Support (5M4339), XXXX College (2026)",
+    "Garda vetting: completed (Oct 2026)",
+    "Patient Moving and Handling (Nov 2026)",
+    "Basic Life Support / CPR (Oct 2026)",
+    "Infection Prevention and Control, and Hand Hygiene (HSELanD, 2026)",
+    "Safeguarding Vulnerable Adults (HSELanD, 2026)"
+  ],
+  "experience": [
+    {
+      "title": "Healthcare Assistant (work placement)",
+      "employer": "XXXX Nursing Home",
+      "employer_context": "120-hour QQI placement, 60-bed residential care",
+      "location": "Dublin",
+      "start": "2026-05",
+      "end": "2026-07",
+      "bullets": [
+        "Supported residents with personal care, dressing, eating and continence care with dignity and privacy",
+        "Assisted with safe moving and handling using hoists under supervision",
+        "Recorded food and fluid intake and reported changes to the nurse in charge",
+        "Used calm, dementia-friendly communication during activities and mealtimes"
+      ]
+    },
+    {
+      "title": "Ward Assistant",
+      "employer": "XXXX Hospital",
+      "employer_context": "300-bed general hospital",
+      "location": "XXXX, XXXX",
+      "start": "2022-01",
+      "end": "2024-06",
+      "bullets": [
+        "Prepared beds, restocked supplies and kept patient areas clean to infection-control standards",
+        "Helped nurses with patient transfers and meal service"
+      ]
+    }
+  ],
+  "skills": [
+    "Personal care",
+    "Dementia care",
+    "Moving and handling",
+    "Infection control",
+    "Record keeping",
+    "Empathy and communication",
+    "Teamwork"
+  ],
+  "education": [
+    {
+      "qualification": "QQI Level 5 Healthcare Support",
+      "institution": "XXXX College",
+      "location": "Dublin",
+      "start": "2025-09",
+      "end": "2026-06",
+      "details": []
+    },
+    {
+      "qualification": "Bachelor of Science",
+      "institution": "XXXX University",
+      "location": "XXXX, XXXX",
+      "start": "2018",
+      "end": "2021",
+      "details": []
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "XXXX",
+      "level": "Native"
+    }
+  ],
+  "references": "Two references available on request (nursing home placement supervisor and previous hospital manager)"
+}

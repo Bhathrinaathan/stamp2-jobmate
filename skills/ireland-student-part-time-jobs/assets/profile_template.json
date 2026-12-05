@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "created_at": null,
+  "updated_at": null,
+  "student": {
+    "name": null,
+    "email": null,
+    "phone": null,
+    "linkedin": null,
+    "home_area": null,
+    "eircode_routing_key": null,
+    "college": null,
+    "course": null,
+    "course_level": null,
+    "course_end": null
+  },
+  "permission": {
+    "stamp": null,
+    "irp_expiry": null,
+    "ppsn_status": null,
+    "existing_job_hours_per_week": 0
+  },
+  "preferences": {
+    "job_types": [],
+    "avoid": [],
+    "areas_preferred": [],
+    "max_travel": {"minutes": null, "modes": []},
+    "hours_wanted_per_week": null,
+    "availability": {"weekdays": null, "weekends": null, "notes": null},
+    "start": "asap",
+    "min_pay_per_hour": null,
+    "contract_types": ["part-time", "temporary", "fixed-term", "casual"]
+  },
+  "languages": [],
+  "skills": [],
+  "certifications": [],
+  "experience": [],
+  "volunteering": [],
+  "education": [],
+  "cv": {"original_file": null, "last_built": null},
+  "applications": [],
+  "notes": ""
+}

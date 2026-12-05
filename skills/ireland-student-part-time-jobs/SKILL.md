@@ -1,0 +1,158 @@
+---
+name: ireland-student-part-time-jobs
+description: Find part-time jobs in Ireland for international students and write Irish-standard, ATS-friendly CVs tailored to each job (five templates, delivered as Word, PDF and LaTeX). Builds a saved student profile (area, travel distance, job types, experience, visa stamp, languages, CV), searches live Irish job listings and employer careers pages by city and sector, screens them against Stamp 2 work-hour rules, ranks the matches and tracks applications. Use whenever someone mentions a part-time or student job in Ireland (Dublin, Cork, Galway, Limerick or anywhere else), Stamp 2 or IRP work rights, or wants a CV, resume or cover note for an Irish job, even if they never say "international student".
+---
+
+# Ireland part-time jobs for international students
+
+This skill helps an international student in Ireland go from "I need a part-time job" to applications they can send today. It produces three things:
+
+1. **A saved profile file**: the student's preferences and CV facts, kept as a file they reattach next time so they never repeat themselves. It also tracks their applications.
+2. **A ranked shortlist of live jobs** they can legally take. Every job is checked against their immigration stamp's weekly hour limit and their travel limit.
+3. **A tailored, ATS-safe CV** for each job they choose, in the best of five Irish-standard templates, delivered as Word, PDF and LaTeX source. It's built from their real experience and uses the job ad's keywords.
+
+Most students hold **Stamp 2**: up to 20 hours a week during term and up to 40 hours a week from 1 June to 30 September and from 15 December to 15 January. The limit is per week, for all jobs combined, and self-employment is not allowed. Everything else in this skill builds on that rule, so get it right. Full details and other stamps are in `references/stamp-rules.md`.
+
+## Files in this skill
+
+| File | Read it when |
+|---|---|
+| `references/profile-schema.md` | Starting intake, or reading or updating a profile file |
+| `references/stamp-rules.md` | Checking eligibility, or the student asks about work rights, PPSN or tax |
+| `references/job-sources.md` | Before searching for jobs: search order, what each site allows, query recipes |
+| `references/sources-by-location.md` | Searching a specific city or area: national boards, Indeed link patterns, college job portals, shopping-centre jobs pages and local sources for Dublin (by area), Cork, Galway, Limerick, the South-East and other towns |
+| `references/employers-by-sector.md` | Searching a job type: the main part-time employers in 17 sectors with their careers links, plus what's not allowed on Stamp 2 |
+| `references/cv-ats-guide.md` | Before writing or tailoring a CV or cover note: Irish CV standard, the five templates, the JSON format, outputs |
+| `references/red-flags-and-rights.md` | Screening jobs, or the student asks about pay or a suspicious ad |
+| `scripts/check_hours.py` | Every search: works out the student's weekly cap for the dates involved |
+| `scripts/profile_tool.py` | Validating, summarising or updating the profile and the application tracker |
+| `scripts/build_cv.py` | Turning CV content (JSON) into an ATS-safe A4 .docx (and a PDF), in one of five templates |
+| `scripts/build_cv_latex.py` | Turning the same JSON into LaTeX source (.tex) in the same template, and compiling a PDF if pdflatex exists |
+| `scripts/cv_templates.py` | Shared template definitions (used by both builders; no need to run it) |
+| `scripts/ats_check.py` | Checking a built CV against the job description before delivering it |
+| `assets/profile_template.json` | Starting point for a new profile |
+| `assets/templates/*.json` | Complete example CVs for each template (classic, skills-first, first-job, hospitality, care), with `XXXX` placeholders |
+
+Run the scripts with `python3 <this skill's folder>/scripts/<name>.py --help` to see their options. Save every file meant for the student in the place where this environment delivers files (on claude.ai that is `/mnt/user-data/outputs/`), then present or attach it.
+
+## The workflow
+
+### Step 1: Find or start the profile
+
+Look for an attached profile file (any `*job-profile*.json`) or one already in this conversation. If there is one, copy it into the folder where you deliver files and work on the copy, not the uploaded original. Run `profile_tool.py validate`, then `profile_tool.py summary`. Show the student a two- or three-line summary and ask what has changed: new area, new hours, new experience, a new stamp. Then skip to Step 3.
+
+With no profile, do the intake. Ask for their current CV first (upload or paste). It usually answers half the questions, and you only ask about the gaps. Then ask the rest in two or three short rounds, not one long form. Use multiple-choice questions where the interface supports them (stamp, job types, travel time, availability). The full question list and the reasons for each question are in `references/profile-schema.md`. The essentials:
+
+- **Where**: home area or Eircode routing key (for example "Rathmines" or "D06"), and other areas they'd accept
+- **Travel**: maximum commute in minutes, and how they travel (walk, bike, bus, Luas, DART, car)
+- **Work**: kinds of job wanted and not wanted, hours wanted per week, days and times available, earliest start
+- **Background**: experience at home and in Ireland, education and current course, skills, certificates (HACCP, Manual Handling, First Aid, Garda vetting, QQI)
+- **Permission**: immigration stamp, IRP expiry month, whether they have a PPSN yet, and how many hours they already work in any current job
+- **Languages**: with levels. Other languages are a real advantage in tourist-facing retail and hospitality, so ask.
+
+Never ask for or record a PPSN, a passport or IRP number, a date of birth, a full street address or a photo. None of them are needed to find jobs or write a CV, and a profile file gets shared and reattached. If the student volunteers one, leave it out of the file and say why in one line.
+
+### Step 2: Save the profile file
+
+Build the profile from `assets/profile_template.json`. Fill it from the intake and the CV, with experience, education and skills written out in full. The profile is the master copy every tailored CV is built from. Name it `<firstname>-job-profile.json`. Run `profile_tool.py validate` on it, then deliver it with this note: *"Keep this file. Next time, attach it and say 'any new jobs?' or 'tailor my CV for this ad', and I'll pick up where we left off."*
+
+Re-save and re-deliver the profile at the end of any session where it changed, such as new preferences or tracker updates. An out-of-date profile is the main thing that makes the next session worse.
+
+### Step 3: Work out the student's weekly limit
+
+Run `check_hours.py` with the student's stamp, today's date and their existing job hours (add `--start/--end` when the search is for a specific period, like Christmas or summer). It reports:
+
+- the weekly cap that applies now and when it next changes
+- the hours left after their current job
+- for a date range, the cap week by week, with weeks that straddle a holiday boundary flagged
+
+Tell the student the result in one sentence, for example: *"Until 14 December you can take up to 20 hrs/week (8 left after your café job). From 15 December to 15 January, it's 40."* If the stamp is not one the script knows, don't guess. Point them to their college's international office or Immigration Service Delivery (`references/stamp-rules.md`).
+
+### Step 4: Search
+
+Read `references/job-sources.md` first. It explains which sources work, which block page fetching, and the search patterns that find listings anyway. Then open `references/sources-by-location.md` for the student's areas and `references/employers-by-sector.md` for their job types. These give the local boards, shopping-centre jobs pages, college portals and employer careers pages to check. In short:
+
+1. **Use a job-search connector first if one is connected** (Claude's connector directory has an Indeed connector, for example). If none is connected, mention once that connecting one can surface more listings, then carry on.
+2. **Run web searches built from the profile**: each job type × home and accepted areas, with the boards in the reference file and with phrases Irish ads use, such as "Stamp 2", "students welcome" and "part-time". Run several distinct queries, not one broad one.
+3. **Check the employer careers pages for the student's sectors** (from `employers-by-sector.md`) and the **local sources for their areas** (from `sources-by-location.md`). Fetch the pages that allow it to confirm details and that the job is still open.
+4. **For walk-in-friendly work** (cafés, shops, restaurants near home), a places or maps tool can list businesses to drop a CV into. Present these separately from advertised jobs.
+
+Record every job as a job record (fields in `references/profile-schema.md`), with the link and the date you found it. A job you didn't see in a search result or page in this session doesn't exist: never fill a shortlist from memory or invent an employer, pay rate or link. If you can't confirm a posting date or that the job is still open, say so on that row.
+
+### Step 5: Screen, then rank
+
+**Screen out** (and keep count of) any job that:
+- needs more weekly hours than the student's remaining cap for the relevant weeks
+- is self-employed or contractor work (delivery-app riding, taxi or ride-share driving, commission-only "brand ambassador" work, private tutoring or childminding paid cash in hand)
+- pays below the national minimum wage or hides the pay structure
+- shows red flags from `references/red-flags-and-rights.md`
+- is clearly outside the travel limit, or needs a language level the student doesn't have
+
+Hours given as a range are compared with what the student has left. If even the minimum is over the cap, screen it out. If the range starts at or below the cap ("20–30 hrs" with 20 left), keep it, flagged: "only if they agree to cap you at 20 in term". A job with hours that are flexible or not stated also stays in, flagged: "confirm you can cap hours at 20". A pay range that starts below the adult minimum (e.g. "€10–€14.25") usually reflects youth rates. Keep it, but flag that a student aged 20+ must get at least the adult rate.
+
+**Rank the rest** by how well they fit:
+- the student's wanted job types and experience
+- commute time
+- their availability against the shifts mentioned
+- pay
+- how fresh the posting is
+- how close the source is to the employer (career page, then major board, then aggregator, then social media)
+
+Label each **Strong**, **Good** or **Stretch**, with a one-line reason. Labels with reasons are more honest than numeric scores built from incomplete ads.
+
+### Step 6: Present the shortlist
+
+Use this format, with 8 to 12 jobs at most:
+
+```
+Your weekly limit right now: 20 hrs (Stamp 2, term time), 8 hrs left after your current job.
+
+| # | Role · employer | Area · commute | Hours · pay | Posted | Fit | Notes |
+|---|---|---|---|---|---|---|
+| 1 | Barista · Insomnia | Rathmines · 10 min walk | 12–16 hrs · €14.50/hr | 2 days ago | Strong | Weekend shifts match your availability. [Apply](link) |
+
+Screened out: 7 (3 needed 30+ hrs in term time, 2 were self-employed delivery, 1 commission-only, 1 too far).
+Walk-in options near you: [3–6 businesses with addresses, if found]
+```
+
+Then ask which numbers to tailor a CV for. Add the chosen jobs to the tracker with status `shortlisted` (`profile_tool.py track`).
+
+### Step 7: Tailor the CV
+
+Read `references/cv-ats-guide.md`. For each chosen job:
+
+1. Get the full job description: fetch the ad, or ask the student to paste it if the site blocks fetching. Save it as a text file.
+2. Pull out the must-haves: skills, certificates, availability and experience. Match each one to real evidence in the profile.
+3. Choose the template that fits the student and the role (`cv-ats-guide.md` §2):
+   - `classic`: has customer-facing experience; the default
+   - `skills-first`: experience in another field
+   - `first-job`: no paid experience
+   - `hospitality`: café, restaurant, bar or hotel roles
+   - `care`: healthcare assistant or home care roles
+4. Write the CV content as JSON, starting from `assets/templates/<template>.json`. Write a profile aimed at this role, skills in the ad's own words wherever the student truly has them, and experience bullets chosen and reworded for this job. Include the right-to-work and availability lines, and replace every `XXXX` placeholder with the student's real details from the profile.
+5. Build all three outputs:
+   - `build_cv.py cv.json --out Firstname-Lastname-CV-Employer.docx --pdf` (Word, plus a PDF)
+   - `build_cv_latex.py cv.json --out Firstname-Lastname-CV-Employer.tex --pdf` (LaTeX source; `--pdf` test-compiles it where pdflatex exists, saving `...-latex.pdf` so the Word-built PDF isn't overwritten)
+6. Check it: `ats_check.py --cv <docx> --jd <jd.txt>`. Fix structure warnings and any leftover placeholders. For missing keywords, add each one only if the student really has that skill or experience. Otherwise, list it as a gap and suggest how to close it (for example, a short HACCP or Manual Handling course).
+7. Deliver the files:
+   - the .docx (the best upload for most forms and ATS)
+   - the PDF built from the Word file
+   - the .tex file, with its **LaTeX source pasted in a code block** in the reply so the student can copy it into Overleaf
+   Add two or three lines on what was tailored, which template you used and why, and the ATS match result. Offer a 120–180 word cover note if the application asks for one.
+
+**Never invent experience, employers, dates, certificates or skills.** Rephrasing real experience in the employer's language is the job. Fabrication can cost the student the job at interview, or worse. Overseas work, family-business work, volunteering, college societies and projects all count. Present them in terms an Irish employer recognises.
+
+Update the tracker (`status: cv_ready`, plus the CV file name) and re-deliver the profile.
+
+### Step 8: Follow up
+
+Close with one practical next step, not a recap. For example: apply to #1 and #3 today, drop CVs at the walk-in places on Saturday morning, and attach the profile next week for a fresh search. If the student comes back saying they applied, got an interview, got an offer or heard nothing, update the tracker statuses and re-deliver the profile. If this environment can schedule recurring tasks, offer a weekly "new jobs" check.
+
+## Principles
+
+- **Legal first, then fit.** A great job that breaks their stamp conditions puts their permission to stay at risk, so the hour check comes before ranking. State the rule with its official link. Don't give immigration advice beyond the published rules.
+- **Real listings only.** A shortlist with one invented job is worse than a shorter honest one.
+- **Truthful CVs.** Tailoring means choosing and phrasing, never inventing.
+- **Privacy by default.** Record an area, not an address. Never record ID numbers.
+- **Language.** Reply in the language the student writes in. Write CVs and cover notes in English with Irish/UK spelling ("organised", "CV"), since that's what Irish employers expect.
+- **Keep it moving.** Students juggle classes and rent. Ask only what changes the result, and get to a shortlist in the first session whenever possible.

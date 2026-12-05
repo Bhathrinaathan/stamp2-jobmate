@@ -1,0 +1,89 @@
+{
+  "template": "hospitality",
+  "name": "XXXX XXXX",
+  "target_title": "Barista / Café Assistant",
+  "contact": {
+    "location": "XXXX, Dublin X",
+    "phone": "+353 8X XXX XXXX",
+    "email": "xxxx@xxxx.com",
+    "linkedin": null
+  },
+  "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
+  "availability": "Weekends from 7am, weekday mornings until 11am. Full-time availability 15 Dec–15 Jan.",
+  "profile": "Barista with two years' experience in busy specialty cafés, confident on espresso machines and latte art and used to queues of 150+ customers a morning. Trained in food safety and allergen awareness. Looking for weekend and early-morning café shifts.",
+  "certifications": [
+    {
+      "name": "HACCP Level 2 (food safety)",
+      "issuer": "XXXX Training",
+      "date": "2026-09"
+    },
+    {
+      "name": "Barista skills course",
+      "issuer": "XXXX Coffee Academy",
+      "date": "2024-03"
+    },
+    {
+      "name": "Allergen awareness",
+      "issuer": "Online course",
+      "date": "2026-09"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Barista",
+      "employer": "XXXX Coffee",
+      "employer_context": "Specialty café, 2 sites",
+      "location": "XXXX, XXXX",
+      "start": "2023-01",
+      "end": "2024-12",
+      "bullets": [
+        "Prepared espresso drinks, filter coffee and latte art for 150+ customers each morning",
+        "Ran the till (cash and card) and balanced it at close",
+        "Cleaned and calibrated the espresso machine and grinders daily",
+        "Followed HACCP checks: fridge temperatures, cleaning schedules and allergen labelling"
+      ]
+    },
+    {
+      "title": "Waiter",
+      "employer": "XXXX Restaurant",
+      "employer_context": "60-cover family restaurant",
+      "location": "XXXX, XXXX",
+      "start": "2021-06",
+      "end": "2022-12",
+      "bullets": [
+        "Took orders, served tables and suggested specials to raise average spend",
+        "Handled complaints politely and passed allergy information to the kitchen"
+      ]
+    }
+  ],
+  "skills": [
+    "Espresso drinks and latte art",
+    "Customer service",
+    "Cash and card payments (POS)",
+    "Food preparation",
+    "HACCP and allergen procedures",
+    "Upselling",
+    "Cleaning and closing duties"
+  ],
+  "education": [
+    {
+      "qualification": "Higher Diploma in XXXX",
+      "institution": "XXXX College",
+      "location": "Dublin",
+      "start": "2026-09",
+      "end": "Expected Jun 2027",
+      "details": []
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "XXXX",
+      "level": "Native"
+    }
+  ],
+  "references": "Available on request"
+}
