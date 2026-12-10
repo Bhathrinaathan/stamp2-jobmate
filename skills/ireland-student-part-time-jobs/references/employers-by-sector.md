@@ -1,6 +1,6 @@
-# Employers that hire part-time, by sector, with careers links
+# Employers that hire part-time, by sector
 
-Checked 5 December 2026. Each link is the employer's own careers page, or the hiring platform it uses (Rezoomo, Recruitee, Workday and similar), unless marked *(Indeed page)*, meaning the employer has no public careers site and advertises on Indeed. Links change, so if one fails, search `<employer> careers Ireland` and use the official result. **Never present an employer as hiring unless a current posting is found.** This list is for targeted searches and walk-in plans.
+Checked 5 December 2026. For each employer, the "Find it" column gives the search phrase that brings up its official careers page, and the hiring platform it used when checked (its own site, Rezoomo, Recruitee, Workday and similar). *Indeed company page* means the employer had no public careers site and advertised on Indeed. Use the result on the employer's own site or its named platform, not a copy on an aggregator, and give the student the address you found. **Never present an employer as hiring unless a current posting is found.** This list is for targeted searches and walk-in plans.
 
 How to use it: pick the sectors matching the student's `preferences.job_types`, then (a) search each employer's careers page for vacancies in the student's area, and (b) add nearby branches to the walk-in list.
 
@@ -29,178 +29,178 @@ How to use it: pick the sectors matching the student's `preferences.job_types`, 
 ## 1. Supermarkets and convenience
 Typical roles: customer assistant, checkout operator, shop floor or deli assistant, night replenishment. Weekend availability is valued.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Tesco Ireland | https://www.tesco.com/careers/en-GB/republic-of-ireland | Store roles often 15–30 hrs. Check the minimum hours fit the cap. |
-| Dunnes Stores | https://www.dunnesstores.com/careers | Store staff and seasonal vacancies |
-| Lidl Ireland | https://jobs.lidl.ie/ | Customer assistant, often fixed-term part-time |
-| Aldi Ireland | https://www.aldirecruitment.ie/ | Store assistant ads have listed 25 hrs/week, which is over the term-time cap. Better for the holiday windows or Stamp 1G. |
-| SuperValu (Musgrave, independently owned stores) | https://supervalu.ie/careers | Vacancy search: https://supervalu.ie/careers/vacancies/search/ |
-| Centra (Musgrave) | https://centra.ie/careers | Vacancy search: https://centra.ie/careers/vacancies/search/ |
-| SPAR / EUROSPAR / MACE / Londis (BWG) | https://sparcareers.recruitee.com/ | Many stores are franchised, so also walk in |
-| Marks & Spencer Ireland | https://ie-jobs.marksandspencer.com/ | Food hall and clothing |
-| Circle K Ireland | https://workwithus.circlek.com/global/en/ireland | Forecourt shops, incl. part-time overnight |
-| Applegreen | https://applegreen-stores.rezoomo.com/ | Motorway and forecourt stores |
-| Maxol | https://www.maxol.ie/careers | Email CV to the address on the page |
+| Tesco Ireland | `Tesco careers Republic of Ireland` · own site | Store roles often 15–30 hrs. Check the minimum hours fit the cap. |
+| Dunnes Stores | `Dunnes Stores careers` · own site | Store staff and seasonal vacancies |
+| Lidl Ireland | `Lidl Ireland jobs` · own jobs site | Customer assistant, often fixed-term part-time |
+| Aldi Ireland | `Aldi recruitment Ireland` · own recruitment site | Store assistant ads have listed 25 hrs/week, which is over the term-time cap. Better for the holiday windows or Stamp 1G. |
+| SuperValu (Musgrave, independently owned stores) | `SuperValu careers vacancies` · own site with a vacancy search | Each store hires for itself, so also walk in |
+| Centra (Musgrave) | `Centra careers vacancies` · own site with a vacancy search | |
+| SPAR / EUROSPAR / MACE / Londis (BWG) | `SPAR careers Ireland` · Recruitee | Many stores are franchised, so also walk in |
+| Marks & Spencer Ireland | `Marks and Spencer Ireland jobs` · own jobs site | Food hall and clothing |
+| Circle K Ireland | `Circle K Ireland work with us` · own careers site | Forecourt shops, incl. part-time overnight |
+| Applegreen | `Applegreen stores jobs Rezoomo` · Rezoomo | Motorway and forecourt stores |
+| Maxol | `Maxol careers` · own site | Asks for CVs by email, sent to the address on its careers page |
 
 ## 2. Fashion, footwear and department stores
 Typical roles: sales assistant/advisor, fitting rooms, stockroom. Big seasonal hiring from September to November.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Penneys (Primark) | https://careers.primark.com/en/ireland-jobs | Retail assistant |
-| H&M | https://career.hm.com/ | Select Ireland. Temporary part-time 8/12/16-hour contracts are common. |
-| Zara, Pull&Bear, Bershka, Stradivarius, Massimo Dutti (Inditex) | https://www.inditexpeople.com/ie/en/joinus/store | One portal for all Inditex brands in Ireland |
-| TK Maxx / Homesense (TJX) | https://jobs.tjx.com/global/en/uk-ireland-jobs | |
-| Next | https://careers.next.co.uk/ | Filter location to Ireland. Seasonal roles. |
-| Brown Thomas / Arnotts | https://www.brownthomasarnottscareers.com/ | Christmas positions |
+| Penneys (Primark) | `Primark careers Ireland jobs` · own careers site | Retail assistant |
+| H&M | `H&M careers Ireland` · own careers site | Select Ireland. Temporary part-time 8/12/16-hour contracts are common. |
+| Zara, Pull&Bear, Bershka, Stradivarius, Massimo Dutti (Inditex) | `Inditex careers Ireland store` · Inditex's careers site | One portal for all Inditex brands in Ireland |
+| TK Maxx / Homesense (TJX) | `TJX careers UK Ireland` · own careers site | |
+| Next | `Next careers Ireland` · own careers site | Filter location to Ireland. Seasonal roles. |
+| Brown Thomas / Arnotts | `Brown Thomas Arnotts careers` · own careers site | Christmas positions |
 | Marks & Spencer | see §1 | |
 | Other names to search or walk in | River Island, New Look, Schuh, Skechers, Pandora, Lovisa, Claire's, The Perfume Shop, Superdry, Tommy Hilfiger, Carraig Donn, Paco | Mostly advertised on Indeed |
 
 ## 3. Sports retail
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Decathlon Ireland | https://jobs.decathlon.co.uk/ | UK & Ireland careers site. Irish roles also on Indeed: https://ie.indeed.com/cmp/Decathlon *(Indeed page)* |
-| Life Style Sports | https://www.lifestylesports.com/ie/careers-at-life-style-sports/careers-at-life-style-sports.html | |
-| Intersport Elverys | search `Intersport Elverys careers` | Part-time sports advisor roles appear on LinkedIn and Indeed |
+| Decathlon Ireland | `Decathlon jobs UK Ireland` · UK & Ireland careers site | Irish roles also on its *Indeed company page* |
+| Life Style Sports | `Life Style Sports careers` · own site | |
+| Intersport Elverys | `Intersport Elverys careers` | Part-time sports advisor roles appear on LinkedIn and Indeed |
 | JD Sports, Sports Direct, Gym+Coffee | search by name | Gym+Coffee has advertised 10+ hr roles at shopping centres |
 
 ## 4. Pharmacy, health and beauty
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Boots Ireland | https://www.boots.jobs/ | Seasonal customer assistants nationwide |
-| McCabes Pharmacy | https://www.mccabespharmacy.com/pages/careers | OTC sales assistant |
-| Superdrug | https://www.superdrug.jobs/ | |
-| Hickey's Pharmacy | search `Hickey's Pharmacy careers` | Part-time healthcare advisor roles on LinkedIn |
+| Boots Ireland | `Boots jobs Ireland` · own jobs site | Seasonal customer assistants nationwide |
+| McCabes Pharmacy | `McCabes Pharmacy careers` · own site | OTC sales assistant |
+| Superdrug | `Superdrug jobs Ireland` · own jobs site | |
+| Hickey's Pharmacy | `Hickey's Pharmacy careers` | Part-time healthcare advisor roles on LinkedIn |
 | Others to search | Lloyds/Haven pharmacies, Sephora, Lush, Inglot | |
 
 ## 5. Home, electronics, DIY, toys and books
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| IKEA Ireland (Ballymun) | https://www.ikea.com/ie/en/this-is-ikea/work-with-us/ | Dedicated part-time page; flexible schedules |
-| Harvey Norman Ireland | https://www.harveynorman.ie/pages/careers | |
-| DID Electrical | https://www.did.ie/pages/careers-at-did-electrical | |
-| Woodie's | https://www.woodies-careers.ie/ | Store colleague roles |
-| Eason | https://ie.indeed.com/cmp/Easons *(Indeed page)* | Sales assistants nationwide |
+| IKEA Ireland (Ballymun) | `IKEA Ireland work with us` · own site | Dedicated part-time page; flexible schedules |
+| Harvey Norman Ireland | `Harvey Norman Ireland careers` · own site | |
+| DID Electrical | `DID Electrical careers` · own site | |
+| Woodie's | `Woodie's careers` · own careers site | Store colleague roles |
+| Eason | `Eason jobs Indeed` · *Indeed company page* | Sales assistants nationwide |
 | Others to search or walk in | Smyths Toys (heavy Christmas hiring), Dealz, EuroGiant, Mr Price, Homestore + More, Currys | Mostly on Indeed and Facebook |
 
 ## 6. Cafés and coffee chains
 Typical roles: barista, café assistant, all-rounder. Food safety training (HACCP) helps.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Starbucks | https://www.starbucksemeacareers.com/ | EMEA careers site |
-| Costa Coffee (Ireland) | https://costa-coffee.rezoomo.com/ | |
-| Caffè Nero Ireland | https://www.caffenero.com/ie/careers | Barista, shift leader |
-| Butlers Chocolate Café | https://butlerschocolates.com/pages/careers | Baristas and sales assistants |
-| Avoca (run by Aramark) | https://aramarkcareers.com/Northern-Europe | Search "Avoca" |
+| Starbucks | `Starbucks EMEA careers Ireland` · EMEA careers site | |
+| Costa Coffee (Ireland) | `Costa Coffee Ireland Rezoomo` · Rezoomo | |
+| Caffè Nero Ireland | `Caffe Nero Ireland careers` · own site | Barista, shift leader |
+| Butlers Chocolate Café | `Butlers Chocolates careers` · own site | Baristas and sales assistants |
+| Avoca (run by Aramark) | `Aramark careers Northern Europe Avoca` · Aramark's careers site | Search "Avoca" there |
 | Others to search or walk in | Insomnia, Bewley's, O'Briens, Coffeeangel, Bagel Factory, Joe & the Juice, Cinnamon, independent cafés | Walk-ins work well for independents |
 
 ## 7. Quick-service restaurants
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| McDonald's Ireland | https://www.mcdonalds.com/ie/en-ie/careers.html | Crew member; flexible shifts |
-| Supermac's | https://supermacs.ie/careers/ | Jobs board: https://supermacs.ie/jobs/ |
-| Burger King Ireland | https://www.burgerking.ie/careers | |
-| KFC Ireland | https://www.kfc.ie/careers | Team member |
-| Five Guys Ireland | https://www.fiveguys.ie/careers/ | |
-| Boojum | https://boojummex.com/work-at-boojum | |
+| McDonald's Ireland | `McDonald's Ireland careers` · own site | Crew member; flexible shifts |
+| Supermac's | `Supermac's jobs` · own site with a jobs board | |
+| Burger King Ireland | `Burger King Ireland careers` · own site | |
+| KFC Ireland | `KFC Ireland careers` · own site | Team member |
+| Five Guys Ireland | `Five Guys Ireland careers` · own site | |
+| Boojum | `work at Boojum` · own site | |
 | Others to search | Nando's, Eddie Rocket's, Zambrero, Subway, Chopped, Domino's (in-store roles) | Delivery driving is often self-employed, so check the contract. |
 
 ## 8. Hotels, pubs and restaurant groups
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Dalata (Maldron, Clayton) | https://careers.dalatahotelgroup.com/ | Housekeeping, food & beverage, breakfast, public area cleaner |
-| Travelodge Ireland | https://www.travelodge.ie/about-us/careers | |
-| Press Up Group (Dublin bars, restaurants, hotels) | https://ie.indeed.com/cmp/Press-Up-Group *(Indeed page)* | |
-| Hotel industry jobs board | https://www.ihf.ie/ | Irish Hotels Federation member vacancies, mostly full-time |
+| Dalata (Maldron, Clayton) | `Dalata Hotel Group careers` · own careers site | Housekeeping, food & beverage, breakfast, public area cleaner |
+| Travelodge Ireland | `Travelodge Ireland careers` · own site | |
+| Press Up Group (Dublin bars, restaurants, hotels) | `Press Up Group jobs Indeed` · *Indeed company page* | |
+| Irish Hotels Federation | `Irish Hotels Federation jobs` | Member hotels' vacancies, mostly full-time |
 | Others to search | Tifco (Crowne Plaza Ireland), iNua, The Doyle Collection, local hotels | Bar work: must be 18+. Some ask for Responsible Serving of Alcohol training. |
 
 ## 9. Contract catering (canteens, campuses, stadiums)
 Often weekday daytime shifts, which can suit lecture timetables.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Aramark Ireland | https://aramarkcareers.com/Northern-Europe | Catering assistant, cleaner, event staff (incl. Croke Park catering) |
-| Compass Group Ireland | https://www.compass-group.ie/join-the-family/careers/ | Also runs Aviva Stadium hospitality |
-| BaxterStorey Ireland | https://baxterstorey.ie/careers/ | May require Garda vetting and 5-year history for some sites |
-| Sodexo (UK & Ireland) | https://www.sodexojobs.co.uk/jobs?location_country=Island+of+Ireland | Barista, weekend roles |
+| Aramark Ireland | `Aramark careers Northern Europe` · own careers site | Catering assistant, cleaner, event staff (incl. Croke Park catering) |
+| Compass Group Ireland | `Compass Group Ireland careers` · own site | Also runs Aviva Stadium hospitality |
+| BaxterStorey Ireland | `BaxterStorey Ireland careers` · own site | May require Garda vetting and 5-year history for some sites |
+| Sodexo (UK & Ireland) | `Sodexo jobs Ireland` · UK & Ireland jobs site | Filter to the island of Ireland. Barista, weekend roles. |
 
 ## 10. Cinemas, leisure and events
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Omniplex | https://www.omniplex.ie/explore/careers | |
-| ODEON Ireland | https://www.odeoncinemasgroup.com/careers/ | Cinema host |
-| IMC Cinemas | https://ie.indeed.com/cmp/Imc-Cinema-Group-2 *(Indeed page)* | |
-| Leisureplex | https://leisureplex.ie/careers/ | Bowling and family entertainment |
-| Croke Park | https://crokepark.ie/stadium/about/careers | Catering via Aramark |
-| Aviva Stadium | https://www.avivastadium.ie/careers | Event staff, bar, waiting (Compass Group) |
+| Omniplex | `Omniplex careers` · own site | |
+| ODEON Ireland | `ODEON Cinemas Group careers` · own site | Cinema host |
+| IMC Cinemas | `IMC Cinemas jobs Indeed` · *Indeed company page* | |
+| Leisureplex | `Leisureplex careers` · own site | Bowling and family entertainment |
+| Croke Park | `Croke Park careers` · own site | Catering via Aramark |
+| Aviva Stadium | `Aviva Stadium careers` · own site | Event staff, bar, waiting (Compass Group) |
 | Others | Flyefit, Westwood and local gyms (reception), 3Arena, Bord Gáis Energy Theatre | Event work suits the 40-hour holiday windows |
 
 ## 11. Healthcare assistant and home care
 Very common for international students. Usually needs **QQI Level 5 Healthcare** (or to be working towards it), **Garda vetting** (start early, since it takes weeks), **Manual Handling / Patient Moving & Handling**, and often a police certificate from home. Confirm that shifts can be kept within 20 hrs in term.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Dovida (formerly Home Instead) | https://dovida.ie/career/become-a-caregiver/ | Home care |
-| Bluebird Care | https://www.bluebirdcarecareers.ie/vacancies | Paid in half-hour rates |
-| Comfort Keepers | https://comfortkeepers.ie/jobs | |
-| Caremark Ireland | https://www.caremark.ie/job-opportunities/ | |
-| HSE | https://careerhub.hse.ie/ | HCA roles, mostly full-time or panels |
-| Mowlam Healthcare (nursing homes) | https://www.mowlamhealthcare.com/careers/ | |
-| emeis Ireland (nursing homes) | https://emeis.ie/work-with-us/ | Also catering and housekeeping roles |
+| Dovida (formerly Home Instead) | `Dovida Ireland become a caregiver` · own site | Home care |
+| Bluebird Care | `Bluebird Care careers vacancies Ireland` · own careers site | Paid in half-hour rates |
+| Comfort Keepers | `Comfort Keepers Ireland jobs` · own site | |
+| Caremark Ireland | `Caremark Ireland job opportunities` · own site | |
+| HSE | `HSE Career Hub` · the HSE's careers site | HCA roles, mostly full-time or panels |
+| Mowlam Healthcare (nursing homes) | `Mowlam Healthcare careers` · own site | |
+| emeis Ireland (nursing homes) | `emeis Ireland work with us` · own site | Also catering and housekeeping roles |
 | Others | Platinum Homecare, Care For Me, local nursing homes | |
 
 ## 12. Childcare
 Ireland requires a childcare qualification (QQI Level 5 in Early Childhood Care and Education is the usual minimum) and Garda vetting.
 
-| Employer | Careers link |
+| Employer | Find it |
 |---|---|
-| Giraffe Childcare | https://careers.giraffe.ie/giraffe/careers-home |
+| Giraffe Childcare | `Giraffe Childcare careers` · own careers site |
 | Others | Park Academy, Links Childcare, local crèches and after-school services |
 
 ## 13. Warehouse, logistics and post
 Check shift length against the cap; 10–12 hour shifts add up fast. Manual Handling is usually needed.
 
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| Amazon Ireland (Baldonnell, Dublin 22) | https://jobs.amazon.ie/associate-roles | Seasonal roles have been 40 hrs over 4 days, so only in the holiday windows |
-| An Post | https://www.anpost.com/Working-with-An-Post/Careers | Christmas temp roles |
-| DPD Ireland | https://www.dpd.ie/jobs-delivery-logistics-at-dpd/ | Depot roles. Many drivers are owner-drivers (self-employed), so not allowed. |
+| Amazon Ireland (Baldonnell, Dublin 22) | `Amazon Ireland associate roles` · own jobs site | Seasonal roles have been 40 hrs over 4 days, so only in the holiday windows |
+| An Post | `An Post careers` · own site | Christmas temp roles |
+| DPD Ireland | `DPD Ireland jobs` · own site | Depot roles. Many drivers are owner-drivers (self-employed), so not allowed. |
 
 ## 14. Cleaning and facilities
 Contract cleaning has its own legal minimum rate (an Employment Regulation Order), which is higher than the national minimum.
 
-| Employer | Careers link |
+| Employer | Find it |
 |---|---|
-| ISS | https://issjobs.recruiting.com/ (filter Ireland) |
-| Bidvest Noonan | https://bidvestnoonan.com/careers/ |
+| ISS | `ISS jobs Ireland` · own jobs site (filter to Ireland) |
+| Bidvest Noonan | `Bidvest Noonan careers` · own site |
 | Aramark, Sodexo | see §9 |
 
 ## 15. Airports and travel retail
-| Employer | Careers link | Notes |
+| Employer | Find it | Notes |
 |---|---|---|
-| daa (Dublin and Cork airports) | https://www.daa.ie/careers/ | Retail sales and operational staff. Airport security needs vetting. |
-| ARI (The Loop duty free) | https://www.daa.ie/careers/ari/ | |
-| Shannon Airport Group | https://snnairportgroup.ie/careers/ | |
+| daa (Dublin and Cork airports) | `daa careers` · own site | Retail sales and operational staff. Airport security needs vetting. |
+| ARI (The Loop duty free) | `ARI careers daa` · on daa's careers site | |
+| Shannon Airport Group | `Shannon Airport Group careers` · own site | |
 
 ## 16. Recruitment agencies (temp and part-time)
-| Agency | Link | Good for |
+| Agency | Find it | Good for |
 |---|---|---|
-| Cpl | https://www.cpl.com/ | Office temp, healthcare, general |
-| Staffline Recruitment Ireland (formerly Grafton) | https://stafflinerecruit.com/ | General and industrial temp |
-| Hays Ireland | https://www.hays.ie/job-search/temp-jobs | Office and admin temp |
-| Excel Recruitment | https://www.excelrecruitment.com/jobs/hotel-catering/ | Hospitality and catering temp |
-| Noel Group | https://noelgroup.ie/jobs | Catering, relief kitchen staff, logistics |
+| Cpl | `Cpl jobs Ireland` | Office temp, healthcare, general |
+| Staffline Recruitment Ireland (formerly Grafton) | `Staffline Recruitment Ireland` | General and industrial temp |
+| Hays Ireland | `Hays Ireland temp jobs` | Office and admin temp |
+| Excel Recruitment | `Excel Recruitment hotel catering jobs` | Hospitality and catering temp |
+| Noel Group | `Noel Group jobs` | Catering, relief kitchen staff, logistics |
 
 Agency workers are employees of the agency, so the student gets payslips and the same hour cap applies.
 
 ## 17. Call centres and multilingual support
 Mostly full-time, so better suited to Stamp 1G or the holiday windows. Native speakers of European and Asian languages are in demand.
 
-| Employer | Link |
+| Employer | Find it |
 |---|---|
-| TP (Teleperformance) | https://www.tp.com/en-us/careers/job-opportunities/ (filter Ireland) |
+| TP (Teleperformance) | `TP careers job opportunities Ireland` (filter to Ireland) |
 | Others to search | Concentrix, TTEC, Covalen, Sitel |
 
 ## 18. Not allowed on Stamp 2 (screen out)

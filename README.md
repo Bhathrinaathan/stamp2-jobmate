@@ -13,19 +13,19 @@ Stamp2 JobMate is a Claude plugin for international students in Ireland who want
 
 ## How to use
 
-Install the plugin, then start a chat with something like:
+Start a chat with something like:
 
 - "I'm on Stamp 2 in Dublin 8 and need a part-time job in a café or shop. Here's my CV."
 - "Any new part-time jobs near Cork city for me?" (attach your saved profile file)
 - "Tailor my CV for this Lidl customer assistant ad."
 
-It works in Claude chat, Cowork and Claude Code. Code execution and file creation must be turned on in Claude's settings, so Claude can create the profile file and the Word, PDF and LaTeX CVs.
+It works in Claude on the web, desktop and mobile, and in Claude Code. Code execution and file creation must be turned on in Claude's settings, so Claude can create the profile file and the Word, PDF and LaTeX CVs.
 
 ## What's inside
 
 One skill, `skills/ireland-student-part-time-jobs`, contains:
-- `SKILL.md`: the workflow
-- `references/`: work-permission rules, job sources by city, employers by sector, the CV and ATS guide, CV template specifications (Word layout and LaTeX template), red flags and rights, and the profile format
+- the skill's instructions: the step-by-step workflow
+- `references/`: work-permission rules, job sources by city, employers by sector (with the search phrase for each careers page), the CV and ATS guide, CV template specifications (Word layout and LaTeX template), red flags and rights, and the profile format
 - `assets/`: a profile template and five example CVs (JSON) with `XXXX` placeholders
 
 The plugin contains only Markdown, JSON and an icon, with no executable code. Claude creates the documents itself in its own file workspace.
@@ -40,7 +40,7 @@ The plugin contains only Markdown, JSON and an icon, with no executable code. Cl
 
 ## Important
 
-This plugin gives general information based on published Irish rules (Immigration Service Delivery, Revenue, the Workplace Relations Commission), checked December 2026. It is not legal or immigration advice. Students should confirm their own situation with their college's international office or the official sources linked in the skill. Job listings come from third-party sites; always check the employer before sharing personal details.
+This plugin gives general information based on published Irish rules (Immigration Service Delivery, Revenue, the Workplace Relations Commission), checked December 2026. It is not legal or immigration advice. Students should confirm their own situation with their college's international office or the official sources named in the skill. Job listings come from third-party sites; always check the employer before sharing personal details.
 
 ## Support
 

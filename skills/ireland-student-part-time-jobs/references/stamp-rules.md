@@ -1,6 +1,6 @@
 # Work rules for international students in Ireland
 
-Last checked: 5 December 2026. These rules change from time to time. When a student's question depends on an exact rule, check the official page linked here before stating it, and always give them the link. Rules come from Immigration Service Delivery (ISD, irishimmigration.ie); colleges' international offices restate them.
+Last checked: 5 December 2026. These rules change from time to time. When a student's question depends on an exact rule, search for the official page listed in §5 and check it before stating the rule, then give the student the address you found on the official site. Rules come from Immigration Service Delivery (ISD), the immigration service of the Department of Justice; colleges' international offices restate them.
 
 ## Contents
 1. Stamp 2: the common case
@@ -65,15 +65,19 @@ Worked examples:
 
 ## 4. Getting set up to be paid
 
-1. **PPSN (Personal Public Service Number)**: apply online at MyWelfare.ie with a basic MyGovID account. Students usually need their immigration registration (IRP) done first, plus proof of identity (passport), proof of address and a reason for needing the number (a job offer or employment works). An in-person appointment may be needed. Gov.ie service page: https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/
-2. **Revenue myAccount → register the first job.** For a first job in Ireland, the *employee* registers it (PAYE Services → "Add Job or Pension Details"). They need the employer's tax registration number, their start date and how often they're paid. Until this is done, the employer must deduct **Emergency Tax**, which is much higher. Later jobs are registered by the employer. https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx
+1. **PPSN (Personal Public Service Number)**: apply online through MyWelfare (the Department of Social Protection's online service) with a basic MyGovID account. Students usually need their immigration registration (IRP) done first, plus proof of identity (passport), proof of address and a reason for needing the number (a job offer or employment works). An in-person appointment may be needed. The government's service page explains the steps (search `get a PPS number gov`).
+2. **Revenue myAccount → register the first job.** For a first job in Ireland, the *employee* registers it (PAYE Services → "Add Job or Pension Details"). They need the employer's tax registration number, their start date and how often they're paid. Until this is done, the employer must deduct **Emergency Tax**, which is much higher. Later jobs are registered by the employer. Revenue's guide: search `Revenue starting your first job`.
 3. **Bank account.** Most employers pay by bank transfer. Students typically open one with an Irish bank or a digital bank that issues an IBAN.
 
-## 5. Official sources (give these links to students)
+## 5. Official sources (search for these by name and give students the addresses you find)
 
-- ISD, studying in Ireland and work conditions: https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/
-- ISD, immigration permission stamps explained: https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/
-- ISD, notice to employers on IRP renewals: https://www.irishimmigration.ie/notice-to-employers-regarding-employees-awaiting-renewal-of-their-irp-card/
-- Third Level Graduate Programme (Stamp 1G): https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/
-- Workplace Relations Commission notice on Stamp 2 hours: https://workplacerelations.ie/en/news-media/workplace_relations_notices/changes_to_employment_entitlements_of_non-eea_students_holding_immigration_stamp_2.html
-- Revenue, starting your first job: https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx
+Use the result on the official site itself (Immigration Service Delivery, the Workplace Relations Commission or Revenue), not a summary on another site.
+
+| Topic | Publisher | Search for |
+|---|---|---|
+| Studying in Ireland and student work conditions | ISD | `Irish immigration planning to study in Ireland work` |
+| Immigration permission stamps explained | ISD | `Irish immigration permission stamps` |
+| Notice to employers on IRP card renewals | ISD | `notice to employers employees awaiting renewal of IRP card` |
+| Third Level Graduate Programme (Stamp 1G) | ISD | `Third Level Graduate Programme Stamp 1G` |
+| Stamp 2 hours for non-EEA students | Workplace Relations Commission | `WRC employment entitlements non-EEA students Stamp 2` |
+| Starting your first job (tax registration) | Revenue | `Revenue starting your first job` |

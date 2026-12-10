@@ -2,9 +2,11 @@
 
 Checked 5 December 2026. Start with the national sources (they cover every area), then add the local sources for the student's home area and any area they'd accept (`preferences.areas_preferred`). For employer careers pages by sector, see `employers-by-sector.md`.
 
+This file gives names and search phrases, not web addresses. Search for each source by name, use the result on its own official site (the college, centre or broadcaster itself, not a copy on another site), and give the student the address you found.
+
 ## Contents
 1. National sources (every area)
-2. Indeed location links (pattern)
+2. Surfacing Indeed's location pages
 3. Dublin, by area (incl. Kildare/Maynooth)
 4. Cork
 5. Galway
@@ -17,89 +19,85 @@ Checked 5 December 2026. Start with the national sources (they cover every area)
 
 ## 1. National sources (every area)
 
-| Source | Link | Notes |
+| Source | Search for | Notes |
 |---|---|---|
-| Indeed Ireland | https://ie.indeed.com/ | Biggest volume. Blocks page fetching, but its location pages appear in web search results (§2). |
-| JobsIreland.ie (Department of Social Protection, free public employment service) | https://jobsireland.ie/ | Search by county; plenty of retail, hospitality and care. |
-| StudentJob IE | https://www.studentjob.ie/part-time-job | Dedicated student part-time and temporary jobs. |
-| Rezoomo | https://www.rezoomo.com/jobs/ | Irish hiring platform used by Applegreen, Costa and many hospitality and retail employers. Has a part-time filter. |
-| IrishJobs.ie / Jobs.ie | https://www.irishjobs.ie/ · https://www.jobs.ie/ | Same owner. Retail chains, hospitality, agencies. |
-| LinkedIn Jobs | https://ie.linkedin.com/jobs/ | Retail chains (Aldi, Elverys, Hickey's) post part-time roles here too. |
-| gradireland | https://gradireland.com/ | Some part-time roles with clear closing dates; graduate roles for Stamp 1G. |
-| JobAlert.ie | https://www.jobalert.ie/jobs?search=part-time&jobType=Part-time&sort=date | Smaller employers; runs regional Facebook pages too. |
-| RecruitIreland (Irish Times) | https://www.recruitireland.com/ | County pages: `/jobs-in-ireland/county-dublin` |
-| Aggregators: Careerjet, Jooble, SimplyHired, Glassdoor IE | careerjet.ie · ie.jooble.org · simplyhired.ie · glassdoor.ie | Discovery only. Confirm on the employer's own page. |
+| Indeed Ireland | the role and area (§2) | Biggest volume. Blocks page fetching, but its location pages appear in web search results. |
+| JobsIreland (Department of Social Protection, free public employment service) | `JobsIreland part time <county>` | Search by county; plenty of retail, hospitality and care. |
+| StudentJob Ireland | `StudentJob Ireland part time` | Dedicated student part-time and temporary jobs. |
+| Rezoomo | `Rezoomo part time <area>` | Irish hiring platform used by Applegreen, Costa and many hospitality and retail employers. Has a part-time filter. |
+| IrishJobs and its sister board from the same owner | `IrishJobs part time <area>` | Retail chains, hospitality, agencies. |
+| LinkedIn Jobs | `LinkedIn part time <role> <area>` | Retail chains (Aldi, Elverys, Hickey's) post part-time roles here too. |
+| gradireland | `gradireland part time <area>` | Some part-time roles with clear closing dates; graduate roles for Stamp 1G. |
+| JobAlert | `JobAlert part time <area>` | Smaller employers; runs regional Facebook pages too. |
+| RecruitIreland (Irish Times) | `RecruitIreland part time <county>` | Has county pages and a part-time filter. |
+| Aggregators: Careerjet, Jooble, SimplyHired, Glassdoor Ireland | the role and area | Discovery only. Confirm on the employer's own page. |
 
-## 2. Indeed location links (pattern)
+## 2. Surfacing Indeed's location pages
 
-These page patterns are indexed by search engines and show live listings in results:
-- `https://ie.indeed.com/q-part-time-l-<city>,-county-<county>-jobs.html`, e.g. https://ie.indeed.com/q-part-time-l-cork,-county-cork-jobs.html
-- `https://ie.indeed.com/Part-Time-jobs-in-<Area>,-County-<County>`, e.g. https://ie.indeed.com/Part-Time-jobs-in-Dublin,-County-Dublin
-- `https://ie.indeed.com/<Role>-jobs-in-<Area>,-County-<County>`, e.g. "Part-Time-Barista-Cafe-jobs-in-Sandyford,-County-Dublin"
-
-Build a search query in the same shape ("part time barista jobs Sandyford County Dublin") to surface these pages. Give the student the page link so they can apply.
+Indeed's location pages are indexed by search engines and show live listings in the results. Their titles take shapes like "Part-Time jobs in <Area>, County <County>" and "<Role> jobs in <Area>, County <County>". Build a query in the same shape ("part time barista jobs Sandyford County Dublin") to surface them, and give the student the page address from the search result so they can apply.
 
 ---
 
 ## 3. Dublin, by area
 
 **Colleges (check the student's own college first; most portals need a student login):**
-| College | Jobs / careers link |
+
+| College | Search for |
 |---|---|
-| UCD | https://www.ucd.ie/careers/students/findajoborinternship/part-timejobssummerwork/ |
-| Trinity (TCD), MyCareer portal | https://www.tcd.ie/careers/mycareer-sign-in/ |
-| TU Dublin | https://www.tudublin.ie/for-students/career-dev-wip/jobs-and-internships/ |
-| DCU, NCI, Griffith, DBS, IADT, RCSI | search `<college> careers part-time jobs`; most use a student-login careers portal |
+| UCD | `UCD careers part-time jobs summer work` |
+| Trinity (TCD) | `TCD careers MyCareer` (the MyCareer portal) |
+| TU Dublin | `TU Dublin jobs and internships students` |
+| DCU, NCI, Griffith, DBS, IADT, RCSI | `<college> careers part-time jobs`; most use a student-login careers portal |
 
 **Areas:**
 
 | Area | Local sources and hotspots |
 |---|---|
-| City centre (D1, D2, D7, D8) | Grafton St / Henry St retail and Temple Bar hospitality (walk-ins work well). Jervis and Stephen's Green Shopping Centres: search `<centre> jobs`. Croke Park event days: https://crokepark.ie/stadium/about/careers. Dublin Live hiring news: https://www.dublinlive.ie/all-about/jobs/ |
-| South (D4, D6, D14, D16, D18) | **Dundrum Town Centre jobs**: https://www.dundrum.ie/jobs. Swan Centre Rathmines, Nutgrove (Rathfarnham), Stillorgan, Sandyford business-park canteens (contract catering, §9 of employers-by-sector). Aviva Stadium (D4): https://www.avivastadium.ie/careers |
-| South-West (D24, D12) | **The Square Tallaght jobs**: https://www.thesquare.ie/jobs/. TU Dublin Tallaght campus. |
-| West (D22, Clondalkin, Lucan) | **Liffey Valley careers**: https://www.liffeyvalley.ie/careers/. Amazon Baldonnell (holiday windows): https://jobs.amazon.ie/associate-roles. Citywest. |
-| North-West (D15) | **Blanchardstown Centre job opportunities**: https://blanchardstowncentre.ie/job-opportunities/ |
-| North (D9, D11, Swords, Santry) | IKEA Ballymun: https://www.ikea.com/ie/en/this-is-ikea/work-with-us/. Pavilions Swords and Omni Park (search `Pavilions Swords jobs` on Indeed). Dublin Airport: https://www.daa.ie/careers/ and ARI duty free https://www.daa.ie/careers/ari/ |
-| Kildare / Maynooth | Maynooth University careers: https://www.maynoothuniversity.ie/careers/students/jobs-and-experience (Careers Connect portal). Also Kildare Village, Naas, Newbridge (Whitewater). |
+| City centre (D1, D2, D7, D8) | Grafton St / Henry St retail and Temple Bar hospitality (walk-ins work well). Jervis and Stephen's Green Shopping Centres: search `<centre> jobs`. Croke Park event days: search `Croke Park careers`. Dublin Live runs hiring news: search `Dublin Live jobs`. |
+| South (D4, D6, D14, D16, D18) | **Dundrum Town Centre jobs** page. Swan Centre Rathmines, Nutgrove (Rathfarnham), Stillorgan, Sandyford business-park canteens (contract catering, §9 of employers-by-sector). Aviva Stadium (D4): search `Aviva Stadium careers`. |
+| South-West (D24, D12) | **The Square Tallaght jobs** page. TU Dublin Tallaght campus. |
+| West (D22, Clondalkin, Lucan) | **Liffey Valley careers** page. Amazon Baldonnell (holiday windows): search `Amazon Ireland associate roles`. Citywest. |
+| North-West (D15) | **Blanchardstown Centre job opportunities** page. |
+| North (D9, D11, Swords, Santry) | IKEA Ballymun: search `IKEA Ireland work with us`. Pavilions Swords and Omni Park (search `Pavilions Swords jobs`). Dublin Airport: search `daa careers` and `ARI duty free careers`. |
+| Kildare / Maynooth | Maynooth University careers (Careers Connect portal): search `Maynooth University careers jobs and experience`. Also Kildare Village, Naas, Newbridge (Whitewater). |
 
 ## 4. Cork
 
 | Type | Source |
 |---|---|
-| Colleges | UCC Career Services (Careers Connect portal): https://www.ucc.ie/en/careers/ · MTU Student Careers: https://www.mymtu.ie/careers/ |
-| Shopping centres | **Mahon Point vacancies**: https://mahonpointsc.ie/job-vacancies/. Wilton, Douglas Court, Opera Lane, Merchants Quay (search `<centre> jobs`). |
-| Indeed | https://ie.indeed.com/q-part-time-l-cork,-county-cork-jobs.html |
-| Airport | Cork Airport (daa): https://www.daa.ie/careers/ |
+| Colleges | UCC Career Services (Careers Connect portal) · MTU Student Careers. Search each by name. |
+| Shopping centres | **Mahon Point job vacancies** page. Wilton, Douglas Court, Opera Lane, Merchants Quay (search `<centre> jobs`). |
+| Indeed | `part time jobs Cork County Cork` (§2) |
+| Airport | Cork Airport hires through daa: search `daa careers` |
 | Local news | Echo Live and Irish Examiner run "jobs announced" stories; useful for new store openings |
 
 ## 5. Galway
 
 | Type | Source |
 |---|---|
-| Colleges | University of Galway Career Development Centre: https://www.universityofgalway.ie/career-development-centre/. The Students' Union hires part-time staff each year (registered students only); search `University of Galway SU part time staff`. ATU Galway: search `ATU careers`. |
-| Shopping centres | **Eyre Square Centre vacancies**: https://eyresquarecentre.com/vacancies/. Galway Shopping Centre (Headford Road) and Edward Square: search by name. |
-| Local classifieds | Galway Advertiser jobs: https://classifieds.advertiser.ie/advert-category/jobs/ |
-| Indeed | e.g. https://ie.indeed.com/Part-Time-,-Student-jobs-in-Galway,-County-Galway |
+| Colleges | University of Galway Career Development Centre. The Students' Union hires part-time staff each year (registered students only); search `University of Galway SU part time staff`. ATU Galway: search `ATU careers`. |
+| Shopping centres | **Eyre Square Centre vacancies** page. Galway Shopping Centre (Headford Road) and Edward Square: search by name. |
+| Local classifieds | Galway Advertiser jobs classifieds: search `Galway Advertiser jobs` |
+| Indeed | `part time student jobs Galway County Galway` (§2) |
 | Seasonal | Tourism (Salthill, Latin Quarter, hotels) peaks June–September, which matches the 40-hour window. |
 
 ## 6. Limerick and Clare
 
 | Type | Source |
 |---|---|
-| Colleges | UL, finding a job (international students): https://www.ul.ie/global/incoming-students/after-you-arrive/immigration-employment/finding-a-job. TUS and Mary Immaculate College: search `<college> careers`. |
-| Shopping centres | Crescent Shopping Centre posts tenant vacancies on its Facebook page: https://www.facebook.com/crescentshoppingcentre |
-| Local radio jobs | Live 95 Limerick jobs: https://www.live95fm.ie/local/jobs/ |
-| Indeed | https://ie.indeed.com/q-all-part-time-l-limerick,-county-limerick-jobs.html |
-| Clare / Shannon | Shannon Airport Group: https://snnairportgroup.ie/careers/. Excel Recruitment temp catering around Ennis: https://www.excelrecruitment.com/jobs/hotel-catering/ |
+| Colleges | UL's guide to finding a job for international students: search `UL international students finding a job`. TUS and Mary Immaculate College: search `<college> careers`. |
+| Shopping centres | Crescent Shopping Centre posts tenant vacancies on its Facebook page. |
+| Local radio jobs | Live 95 Limerick jobs page: search `Live 95 jobs` |
+| Indeed | `part time jobs Limerick County Limerick` (§2) |
+| Clare / Shannon | Shannon Airport Group careers. Excel Recruitment does temp catering around Ennis: search `Excel Recruitment hotel catering jobs`. |
 
 ## 7. Waterford and the South-East (Carlow, Kilkenny, Wexford)
 
 | Type | Source |
 |---|---|
-| Colleges | SETU current vacancies for students: https://www.setu.ie/current-students/student-support-services/careers-development-centre/appointments-and-job-opportunities/carlow-campus/current-vacancies-for-setu-graduates-and-students |
-| Student platform | The SETU Students' Union has partnered with Gigzly for part-time jobs near campus in Waterford, Carlow, Kilkenny and Wexford (gigzly.ie/setujobs, as announced by the partnership). Verify the listing before applying. |
-| Indeed | e.g. `https://ie.indeed.com/q-part-time-l-waterford,-county-waterford-jobs.html` (same pattern as §2) |
+| Colleges | SETU Careers Development Centre lists current vacancies for students: search `SETU current vacancies for students`. |
+| Student platform | The SETU Students' Union has partnered with Gigzly for part-time jobs near campus in Waterford, Carlow, Kilkenny and Wexford (search `Gigzly SETU jobs`). Verify the listing before applying. |
+| Indeed | `part time jobs Waterford County Waterford` (§2) |
 
 ## 8. Other towns
 
@@ -110,8 +108,8 @@ Build a search query in the same shape ("part time barista jobs Sandyford County
 | Dundalk / Drogheda | DkIT careers (search). Retail parks, M1 motorway services (Applegreen, Circle K). |
 | Kerry (Tralee, Killarney) | MTU Kerry campus (MTU careers above). Killarney hotels hire heavily for summer (June–September). |
 
-For any town: Indeed pattern (§2) + JobsIreland (filter by county) + the local shopping centre's "jobs" page + walk-ins.
+For any town: Indeed location pages (§2) + JobsIreland (filter by county) + the local shopping centre's "jobs" page + walk-ins.
 
 ## 9. Social media and community sources (low trust)
 
-Some genuine local vacancies only appear on Facebook (shopping centre pages, JobAlert regional pages such as "Job Alert Galway"), Instagram accounts like local "jobs" pages, Adverts.ie, or WhatsApp groups. Use them only for discovery. Confirm the employer exists and the job is real, and run the red-flag checks in `red-flags-and-rights.md` before recommending anything. Never pass a student's personal details to a social-media "recruiter".
+Some genuine local vacancies only appear on Facebook (shopping centre pages, JobAlert regional pages such as "Job Alert Galway"), Instagram accounts like local "jobs" pages, the Adverts classifieds site, or WhatsApp groups. Use them only for discovery. Confirm the employer exists and the job is real, and run the red-flag checks in `red-flags-and-rights.md` before recommending anything. Never pass a student's personal details to a social-media "recruiter".

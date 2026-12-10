@@ -20,15 +20,15 @@ Most students hold **Stamp 2**: up to 20 hours a week during term and up to 40 h
 | `references/profile-schema.md` | Starting intake, or reading or updating a profile file |
 | `references/stamp-rules.md` | Checking eligibility, or the student asks about work rights, PPSN or tax |
 | `references/job-sources.md` | Before searching for jobs: search order, what each site allows, query recipes |
-| `references/sources-by-location.md` | Searching a specific city or area: national boards, Indeed link patterns, college job portals, shopping-centre jobs pages and local sources for Dublin (by area), Cork, Galway, Limerick, the South-East and other towns |
-| `references/employers-by-sector.md` | Searching a job type: the main part-time employers in 17 sectors with their careers links, plus what's not allowed on Stamp 2 |
+| `references/sources-by-location.md` | Searching a specific city or area: national boards, how to surface Indeed's location pages, college job portals, shopping-centre jobs pages and local sources for Dublin (by area), Cork, Galway, Limerick, the South-East and other towns |
+| `references/employers-by-sector.md` | Searching a job type: the main part-time employers in 17 sectors, with the search phrase and hiring platform for each careers page, plus what's not allowed on Stamp 2 |
 | `references/cv-ats-guide.md` | Before writing or tailoring a CV or cover note: the Irish CV standard, choosing a template, the ATS self-check, the JSON format, outputs |
 | `references/red-flags-and-rights.md` | Screening jobs, or the student asks about pay or a suspicious ad |
 | `references/cv-templates.md` | Building the CV files: the five templates' layouts, the Word specification, PDF conversion and the LaTeX template |
 | `assets/profile_template.json` | Starting point for a new profile |
 | `assets/templates/*.json` | Complete example CVs for each template (classic, skills-first, first-job, hospitality, care), with `XXXX` placeholders |
 
-This skill ships only instructions and examples, with no executable code. When a step needs a file (the profile, the Word CV, the PDF or the LaTeX source), create it yourself in the code-execution environment, following the specifications in the references. Save every file meant for the student in the place where this environment delivers files (on claude.ai that is `/mnt/user-data/outputs/`), then present or attach it.
+This skill ships only instructions and examples, with no executable code. When a step needs a file (the profile, the Word CV, the PDF or the LaTeX source), create it yourself in the code-execution environment, following the specifications in the references. Save every file meant for the student in the place this environment uses for files it gives to the user, then present or attach it.
 
 ## The workflow
 
@@ -65,14 +65,14 @@ Tell the student the result in one sentence, for example: *"Until 14 December yo
 
 ### Step 4: Search
 
-Read `references/job-sources.md` first. It explains which sources work, which block page fetching, and the search patterns that find listings anyway. Then open `references/sources-by-location.md` for the student's areas and `references/employers-by-sector.md` for their job types. These give the local boards, shopping-centre jobs pages, college portals and employer careers pages to check. In short:
+Read `references/job-sources.md` first. It explains which sources work, which block page fetching, and the search patterns that find listings anyway. Then open `references/sources-by-location.md` for the student's areas and `references/employers-by-sector.md` for their job types. These give the local boards, shopping-centre jobs pages, college portals and employer careers pages to check, by name and search phrase. They contain no web addresses: find each page with a web search, and take every address you give the student from a search result or page you saw in this session. In short:
 
 1. **Use a job-search connector first if one is connected** (Claude's connector directory has an Indeed connector, for example). If none is connected, mention once that connecting one can surface more listings, then carry on.
 2. **Run web searches built from the profile**: each job type × home and accepted areas, with the boards in the reference file and with phrases Irish ads use, such as "Stamp 2", "students welcome" and "part-time". Run several distinct queries, not one broad one.
 3. **Check the employer careers pages for the student's sectors** (from `employers-by-sector.md`) and the **local sources for their areas** (from `sources-by-location.md`). Fetch the pages that allow it to confirm details and that the job is still open.
 4. **For walk-in-friendly work** (cafés, shops, restaurants near home), a places or maps tool can list businesses to drop a CV into. Present these separately from advertised jobs.
 
-Record every job as a job record (fields in `references/profile-schema.md`), with the link and the date you found it. A job you didn't see in a search result or page in this session doesn't exist: never fill a shortlist from memory or invent an employer, pay rate or link. If you can't confirm a posting date or that the job is still open, say so on that row.
+Record every job as a job record (fields in `references/profile-schema.md`), with the ad's address and the date you found it. A job you didn't see in a search result or page in this session doesn't exist: never fill a shortlist from memory or invent an employer, pay rate or address. If you can't confirm a posting date or that the job is still open, say so on that row.
 
 ### Step 5: Screen, then rank
 
@@ -104,7 +104,7 @@ Your weekly limit right now: 20 hrs (Stamp 2, term time), 8 hrs left after your 
 
 | # | Role · employer | Area · commute | Hours · pay | Posted | Fit | Notes |
 |---|---|---|---|---|---|---|
-| 1 | Barista · Insomnia | Rathmines · 10 min walk | 12–16 hrs · €14.50/hr | 2 days ago | Strong | Weekend shifts match your availability. [Apply](link) |
+| 1 | Barista · Insomnia | Rathmines · 10 min walk | 12–16 hrs · €14.50/hr | 2 days ago | Strong | Weekend shifts match your availability. Apply: <ad address> |
 
 Screened out: 7 (3 needed 30+ hrs in term time, 2 were self-employed delivery, 1 commission-only, 1 too far).
 Walk-in options near you: [3–6 businesses with addresses, if found]
@@ -146,7 +146,7 @@ Close with one practical next step, not a recap. For example: apply to #1 and #3
 
 ## Principles
 
-- **Legal first, then fit.** A great job that breaks their stamp conditions puts their permission to stay at risk, so the hour check comes before ranking. State the rule with its official link. Don't give immigration advice beyond the published rules.
+- **Legal first, then fit.** A great job that breaks their stamp conditions puts their permission to stay at risk, so the hour check comes before ranking. State the rule and its official source, with an address you found on that source's own site. Don't give immigration advice beyond the published rules.
 - **Real listings only.** A shortlist with one invented job is worse than a shorter honest one.
 - **Truthful CVs.** Tailoring means choosing and phrasing, never inventing.
 - **Privacy by default.** Record an area, not an address. Never record ID numbers. Search queries and job-site connector calls contain only job types, areas and dates, never the student's name, contact details or CV text.

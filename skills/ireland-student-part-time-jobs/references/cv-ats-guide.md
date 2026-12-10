@@ -63,7 +63,7 @@ You handle the content:
 Read the CV's text the way an ATS would, for example by extracting the text from the .docx or PDF, and check:
 1. **Structure:** no tables, text boxes, columns or images. Nothing in the page header or footer. The text comes out in reading order.
 2. **Contact:** the name, an email and a phone number are in the body text.
-3. **Placeholders:** no `XXXX`, `8X XXX XXXX` or `xxxx@` remains.
+3. **Placeholders:** no `XXXX` (including `8X XXX XXXX` and `XXXX (email address)`) remains.
 4. **Personal data:** no date of birth or age, marital status, nationality line, PPS, passport or IRP number, or photo.
 5. **Essentials:** a right-to-work line, and an availability line if the ad mentions shifts (weekends, evenings, early mornings).
 6. **Length:** 1–2 A4 pages (roughly 450 words a page).
@@ -108,7 +108,7 @@ Verbs: served, handled, prepared, restocked, organised, trained, resolved, opene
   "template": "classic",
   "name": "XXXX XXXX",
   "target_title": "Customer Assistant",
-  "contact": {"location": "XXXX, Dublin X", "phone": "+353 8X XXX XXXX", "email": "xxxx@xxxx.com", "linkedin": null},
+  "contact": {"location": "XXXX, Dublin X", "phone": "+353 8X XXX XXXX", "email": "XXXX (email address)", "linkedin": null},
   "right_to_work": "Stamp 2. Up to 20 hrs/week in term; up to 40 hrs/week 1 Jun–30 Sep and 15 Dec–15 Jan",
   "availability": "Weekday evenings (Mon, Wed, Fri from 4pm) and weekends",
   "profile": "2–3 sentences, tailored to this job",
@@ -134,7 +134,7 @@ Verbs: served, handled, prepared, restocked, organised, trained, resolved, opene
 For every tailored CV, produce all three, following the specifications and LaTeX template in `cv-templates.md`:
 - **.docx**: the file to upload to most application forms and ATS.
 - **.pdf** (from the Word file): for "upload PDF" forms and printing walk-in copies. If you also compile the LaTeX, name that PDF `...-latex.pdf` so it doesn't overwrite the Word-built one.
-- **.tex (LaTeX source)**: for students who keep their CV in LaTeX or Overleaf. It uses only standard packages and compiles with pdfLaTeX unchanged (XeLaTeX also works). Deliver the .tex file **and** paste its source in a code block in the reply, so the student can copy it straight into Overleaf. Skip the paste only if the student says they don't want it.
+- **.tex (LaTeX source)**: for students who keep their CV in LaTeX or Overleaf. It uses only standard LaTeX packages and builds unchanged in Overleaf with its default settings. Deliver the .tex file **and** paste its source in a code block in the reply, so the student can copy it straight into Overleaf. Skip the paste only if the student says they don't want it.
 
 ## 8. Cover note (when the application asks for one)
 

@@ -14,7 +14,7 @@ Last checked: 5 December 2026.
 - Under-20 rates are a percentage of the adult rate (under 18: 70%, age 18: 80%, age 19: 90%). Most international students are 20 or over.
 - Some sectors have a higher legal floor set by an Employment Regulation Order (for example, contract cleaning).
 - Tips don't count toward the minimum wage.
-- Check the current rate: https://www.workplacerelations.ie/en/what_you_should_know/hours-and-wages/national%20minimum%20wage/
+- Check the current rate on the Workplace Relations Commission's national minimum wage page (search `WRC national minimum wage`).
 
 ## Red flags (screen out, or flag clearly)
 
@@ -31,7 +31,7 @@ Last checked: 5 December 2026.
 **Flag but keep:**
 - A long unpaid "trial shift". A short paid trial is normal; several unpaid hours is not. Work done should be paid.
 - Hours "flexible" or not stated. The student should confirm they can be capped at 20 in term.
-- An unknown small business. The student can check it's a registered company with the Companies Registration Office (core.cro.ie).
+- An unknown small business. The student can check it's a registered company with the Companies Registration Office's free company search (CORE).
 - Only an aggregator listing, posted 30+ days ago.
 - A pay range starting below the adult minimum (e.g. "€10.00–€14.25 an hour"). The lower end is usually a youth rate. A student aged 20+ is owed at least the adult rate.
 - Delivery or personal-shopper apps and other "flexible, choose your own hours" platforms. Check whether the student would be an employee with a contract and payslips, or a self-employed contractor (not allowed on Stamp 2).
@@ -47,6 +47,6 @@ All of these apply to part-time, casual and temporary employees too:
 - **Zero-hours contracts** are banned except in genuinely casual or emergency situations.
 - **Statutory sick pay:** 5 days a year, paid at 70% of normal pay up to a daily cap (2026).
 
-Where to get help: Citizens Information (citizensinformation.ie), the Workplace Relations Commission (workplacerelations.ie), the Migrant Rights Centre Ireland (mrci.ie), and the student's students' union or international office.
+Where to get help: Citizens Information, the Workplace Relations Commission, the Migrant Rights Centre Ireland, and the student's students' union or international office. Search for each by name and give the student the address on its official site.
 
-Keep this short in conversation. Mention the one or two points relevant to the student's situation, with the link, rather than reciting the whole list.
+Keep this short in conversation. Mention the one or two points relevant to the student's situation, with where to check them, rather than reciting the whole list.

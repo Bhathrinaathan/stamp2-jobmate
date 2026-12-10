@@ -1,6 +1,6 @@
 # CV templates and how to produce the files
 
-This file defines the five Irish-standard CV templates and exactly how to produce each CV as **Word (.docx)**, **PDF** and **LaTeX (.tex)**. The plugin ships no executable code. You create the files yourself in the code-execution environment, following these specifications so every CV looks the same and stays ATS-safe. Use the environment's built-in Word/document skill if one is available. Otherwise create it with whatever Word-document library is installed.
+This file defines the five Irish-standard CV templates and exactly how to produce each CV as **Word (.docx)**, **PDF** and **LaTeX (.tex)**. The plugin ships no executable code. You create the files yourself in the code-execution environment, following these specifications so every CV looks the same and stays ATS-safe. Use the environment's built-in Word/document skill if one is available. Otherwise use whatever Word-document library the environment has.
 
 ## Contents
 1. The five templates
@@ -77,12 +77,12 @@ A finished CV is normally one page. Two is the maximum. If it runs over, cut old
 
 ## 3. PDF
 
-Make the PDF from the finished .docx (for example with LibreOffice in headless mode, if available) so the two match. Check the PDF:
+Make the PDF from the finished .docx with whatever document converter the environment has, so the two match. Check the PDF:
 - it has the expected number of pages
 - its text can be extracted (copy or text extraction works)
 - words come out in reading order
 
-If no converter is available, deliver the .docx and say the student can "Save as PDF" from Word or Google Docs.
+If there is no converter, deliver the .docx and say the student can "Save as PDF" from Word or Google Docs.
 
 ## 4. LaTeX template
 
@@ -91,7 +91,7 @@ For the LaTeX version, fill this template. Replace each `«…»` placeholder an
 Escape these characters in all student text: `& % $ # _ { } ~ ^ \` (write `\&`, `\%`, `\$`, `\#`, `\_`, `\{`, `\}`, `\textasciitilde{}`, `\textasciicircum{}`, `\textbackslash{}`). Write " · " separators as `\textperiodcentered{}` with spaces around it, and the " | " in the contact line as `\textbar{}`. UTF-8 characters such as é, – and € are fine.
 
 ```latex
-% Template: «Template name». Compile with pdfLaTeX (Overleaf default); XeLaTeX also works.
+% Template: «Template name». Builds in Overleaf with its default settings; Unicode engines also work.
 % ATS-safe: one column, no tables, no images, selectable text, no hyphenation.
 \documentclass[11pt,a4paper]{article}
 \usepackage[a4paper,left=1.9cm,right=1.9cm,top=1.6cm,bottom=1.6cm]{geometry}
@@ -124,8 +124,8 @@ Escape these characters in all student text: `& % $ # _ { } ~ ^ \` (write `\&`, 
 \titlespacing*{\section}{0pt}{8pt}{3pt}
 \setlist[itemize]{leftmargin=1.3em,itemsep=1pt,topsep=2pt,parsep=0pt,label=\textbullet}
 \newcommand{\cventry}[3]{%
-  \par\vspace{4pt}\noindent\textbf{#1}\ifx&#2&\else, #2\fi\par
-  \ifx&#3&\else{\color{muted}#3}\par\fi}
+  \par\vspace{4pt}\noindent\textbf{#1}\ifx\relax#2\relax\else, #2\fi\par
+  \ifx\relax#3\relax\else{\color{muted}#3}\par\fi}
 \hypersetup{pdftitle={«Name» CV}, pdfauthor={«Name»}}
 
 \begin{document}
@@ -133,7 +133,7 @@ Escape these characters in all student text: `& % $ # _ { } ~ ^ \` (write `\&`, 
 {\centering
 {\color{accent}\LARGE\bfseries «Name»}\par
 \vspace{2pt}{\large\color{muted}«Target title»}\par
-\vspace{2pt}«Area» \textbar{} «Phone» \textbar{} \href{mailto:«email»}{«email»}\par
+\vspace{2pt}«Area» \textbar{} «Phone» \textbar{} «Email»\par
 \textbf{Right to work:} «Right-to-work line»\par
 \textbf{Availability:} «Availability line»\par
 }
@@ -170,7 +170,7 @@ Available on request
 
 For a **Key Skills & Achievements** section (`skills-first`), use a list in which each item reads `\item \textbf{«Skill»:} «evidence»`. Projects, Volunteering and Interests follow the same patterns as Work Experience and Profile.
 
-If a LaTeX engine is available, compile the file once to confirm it builds and stays on one or two pages. Name the compiled PDF `...-latex.pdf` so it doesn't overwrite the Word-built PDF.
+If the environment can build LaTeX, build the file once to confirm it builds and stays on one or two pages. Name the compiled PDF `...-latex.pdf` so it doesn't overwrite the Word-built PDF.
 
 ## 5. Final checks before delivering
 
