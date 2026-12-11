@@ -11,15 +11,11 @@ Stamp2 JobMate is a Claude plugin for international students in Ireland who want
 - **Screens and ranks the results.** It removes jobs that break the hour limits, self-employed work (for example, delivery-app riding) and ads with scam red flags, then ranks the rest by fit and commute.
 - **Writes tailored CVs.** There are five Irish-standard templates: Classic, Skills-First, First Job, Hospitality and Care. It includes a keyword checker that compares the CV with the job ad and never adds skills the student doesn't have.
 
-## How to use
-
-Start a chat with something like:
+## Example requests
 
 - "I'm on Stamp 2 in Dublin 8 and need a part-time job in a café or shop. Here's my CV."
 - "Any new part-time jobs near Cork city for me?" (attach your saved profile file)
 - "Tailor my CV for this Lidl customer assistant ad."
-
-It works in Claude on the web, desktop and mobile, and in Claude Code. Code execution and file creation must be turned on in Claude's settings, so Claude can create the profile file and the Word, PDF and LaTeX CVs.
 
 ## What's inside
 
@@ -44,7 +40,7 @@ This plugin gives general information based on published Irish rules (Immigratio
 
 ## Support
 
-Report issues or suggest improvements at https://github.com/Bhathrinaathan/stamp2-jobmate/issues
+Report issues or suggest improvements on the Issues tab of this GitHub repository.
 
 ## License
 

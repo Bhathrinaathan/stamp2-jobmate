@@ -34,15 +34,15 @@ Run several short, distinct queries (each job type × each area), rather than on
 | **Indeed Ireland** | Biggest volume: retail, hospitality, care, cleaning, warehouse | Blocked | Web search shaped like Indeed's page titles (§3). The location pages show listings in the snippet. Give the student the page address from the search result. |
 | **IrishJobs** and its sister board from the same owner | Retail chains, admin, customer service, agencies | Failed in testing | Web search with the board's name and the role; give the student the search page from the result |
 | **LinkedIn Jobs** | Office, admin, multilingual customer support, some retail chains | Blocked | Web search with "LinkedIn" plus the role and area. Mostly useful for Stamp 1G and office roles. |
-| **gradireland** | Some part-time roles with clear closing dates; graduate roles for 1G holders | Usually works | Web search `gradireland part time <area>` |
+| **gradireland** | Some part-time roles with clear closing dates; graduate roles for 1G holders | Usually works | Web search `gradireland part time «area»` |
 | **JobAlert** | Smaller Irish employers | Works | Its job search has a part-time filter. Thin for part-time, so check it but don't rely on it. |
-| **RecruitIreland** (Irish Times) | Mixed. Has a part-time filter and county pages. | Works | Search `RecruitIreland part time <county>` |
+| **RecruitIreland** (Irish Times) | Mixed. Has a part-time filter and county pages. | Works | Search `RecruitIreland part time «county»` |
 | **StudentJob Ireland** | Student-specific part-time and temp jobs | Usually works | Its part-time job section |
 | **JobsIreland** (government) | Free public employment service; retail, care, hospitality | Usually works | Search by county |
 | **Rezoomo** | Irish hiring platform used by Applegreen, Costa and many hospitality and retail employers | Usually works | Its job search with the part-time filter |
-| **Shopping-centre "jobs" pages** | Tenant vacancies in one centre | Usually works | Centres listed in `sources-by-location.md`; search `<centre name> jobs` |
+| **Shopping-centre "jobs" pages** | Tenant vacancies in one centre | Usually works | Centres listed in `sources-by-location.md`; search `«centre name» jobs` |
 | **Applicant-tracking pages** (Workable, Recruitee, Greenhouse, Lever, Personio, SuccessFactors, Workday) | The employer's own live posting, usually with full details | Usually works | Follow the addresses in search results. The best source to confirm a job is still open. |
-| **Employer careers pages** | Supermarkets, fashion, coffee chains, cinemas, hotels | Usually works | Search `<employer> careers Ireland part time` |
+| **Employer careers pages** | Supermarkets, fashion, coffee chains, cinemas, hotels | Usually works | Search `«employer» careers Ireland part time` |
 | **Aggregators** (Jooble, SimplyHired, ZipRecruiter Ireland, Careerjet) | Extra coverage | Varies | Use for discovery only. Postings are often weeks old, so confirm on the employer's page. |
 | **Facebook groups, the Adverts classifieds site, WhatsApp, Gumtree** | Occasional genuine local jobs | n/a | Low trust. Include only with a red-flag check, and say where it came from. |
 
@@ -50,7 +50,7 @@ A connector or fetch that fails once may work on a retry. If it fails twice, mov
 
 ## 3. Query recipes
 
-Build queries from the profile: `job_types` × `home_area` / `areas_preferred`, plus the county. Indeed's own page titles follow the pattern "<Role> jobs in <Area>, County <County>", so queries in that shape match well.
+Build queries from the profile: `job_types` × `home_area` / `areas_preferred`, plus the county. Indeed's own page titles follow the pattern "«Role» jobs in «Area», County «County»", so queries in that shape match well.
 
 ```
 part time barista jobs Rathmines County Dublin
@@ -61,8 +61,8 @@ weekend part time jobs Dublin 15
 part time healthcare assistant Galway students QQI
 christmas temporary part time retail Dublin 2026
 gradireland part time sales assistant Cork
-<employer name> careers Ireland part time
-part time jobs near <college name> campus
+«employer name» careers Ireland part time
+part time jobs near «college name» campus
 ```
 
 Ads in Ireland often say "ideal for students", "Stamp 2 holders welcome", "flexible hours" or "weekend availability". Those phrases make useful extra queries.

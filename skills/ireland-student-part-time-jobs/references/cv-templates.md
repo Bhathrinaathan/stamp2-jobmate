@@ -70,7 +70,7 @@ Never use:
 - shapes or skill bars
 
 File details:
-- Set the document **author** (core properties) to the student's name and the **title** to "<Name> CV". Don't leave a tool or library name there.
+- Set the document **author** (core properties) to the student's name and the **title** to "«Name» CV". Don't leave a tool or library name there.
 - Name the file `Firstname-Lastname-CV-Employer.docx`.
 
 A finished CV is normally one page. Two is the maximum. If it runs over, cut older or less relevant bullets rather than shrinking the font.

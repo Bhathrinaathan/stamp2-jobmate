@@ -34,9 +34,9 @@ This skill ships only instructions and examples, with no executable code. When a
 
 ### Step 1: Find or start the profile
 
-Look for an attached profile file (any `*job-profile*.json`) or one already in this conversation. If there is one, copy it into the folder where you deliver files and work on the copy, not the uploaded original. Check it as described in `references/profile-schema.md` §5, then write the short summary described there. Show the student a two- or three-line summary and ask what has changed: new area, new hours, new experience, a new stamp. Then skip to Step 3.
+Look for an attached profile file (any `*job-profile*.json`) or one already in this conversation. If there is one, copy it into the folder where you deliver files and work on the copy, not the original the student attached. Check it as described in `references/profile-schema.md` §5, then write the short summary described there. Show the student a two- or three-line summary and ask what has changed: new area, new hours, new experience, a new stamp. Then skip to Step 3.
 
-With no profile, do the intake. Ask for their current CV first (upload or paste). It usually answers half the questions, and you only ask about the gaps. Then ask the rest in two or three short rounds, not one long form. Use multiple-choice questions where the interface supports them (stamp, job types, travel time, availability). The full question list and the reasons for each question are in `references/profile-schema.md`. The essentials:
+With no profile, do the intake. Ask for their current CV first (as an attached file or pasted text). It usually answers half the questions, and you only ask about the gaps. Then ask the rest in two or three short rounds, not one long form. Use multiple-choice questions where the interface supports them (stamp, job types, travel time, availability). The full question list and the reasons for each question are in `references/profile-schema.md`. The essentials:
 
 - **Where**: home area or Eircode routing key (for example "Rathmines" or "D06"), and other areas they'd accept
 - **Travel**: maximum commute in minutes, and how they travel (walk, bike, bus, Luas, DART, car)
@@ -49,7 +49,7 @@ Never ask for or record a PPSN, a passport or IRP number, a date of birth, a ful
 
 ### Step 2: Save the profile file
 
-Build the profile from `assets/profile_template.json`. Fill it from the intake and the CV, with experience, education and skills written out in full. The profile is the master copy every tailored CV is built from. Name it `<firstname>-job-profile.json`. Check it (`profile-schema.md` §5), then deliver it with this note: *"Keep this file. Next time, attach it and say 'any new jobs?' or 'tailor my CV for this ad', and I'll pick up where we left off."*
+Build the profile from `assets/profile_template.json`. Fill it from the intake and the CV, with experience, education and skills written out in full. The profile is the master copy every tailored CV is built from. Name it `Firstname-job-profile.json` (the student's first name). Check it (`references/profile-schema.md` §5), then deliver it with this note: *"Keep this file. Next time, attach it and say 'any new jobs?' or 'tailor my CV for this ad', and I'll pick up where we left off."*
 
 Re-save and re-deliver the profile at the end of any session where it changed, such as new preferences or tracker updates. An out-of-date profile is the main thing that makes the next session worse.
 
@@ -69,7 +69,7 @@ Read `references/job-sources.md` first. It explains which sources work, which bl
 
 1. **Use a job-search connector first if one is connected** (Claude's connector directory has an Indeed connector, for example). If none is connected, mention once that connecting one can surface more listings, then carry on.
 2. **Run web searches built from the profile**: each job type × home and accepted areas, with the boards in the reference file and with phrases Irish ads use, such as "Stamp 2", "students welcome" and "part-time". Run several distinct queries, not one broad one.
-3. **Check the employer careers pages for the student's sectors** (from `employers-by-sector.md`) and the **local sources for their areas** (from `sources-by-location.md`). Fetch the pages that allow it to confirm details and that the job is still open.
+3. **Check the employer careers pages for the student's sectors** (from `references/employers-by-sector.md`) and the **local sources for their areas** (from `references/sources-by-location.md`). Fetch the pages that allow it to confirm details and that the job is still open.
 4. **For walk-in-friendly work** (cafés, shops, restaurants near home), a places or maps tool can list businesses to drop a CV into. Present these separately from advertised jobs.
 
 Record every job as a job record (fields in `references/profile-schema.md`), with the ad's address and the date you found it. A job you didn't see in a search result or page in this session doesn't exist: never fill a shortlist from memory or invent an employer, pay rate or address. If you can't confirm a posting date or that the job is still open, say so on that row.
@@ -104,13 +104,13 @@ Your weekly limit right now: 20 hrs (Stamp 2, term time), 8 hrs left after your 
 
 | # | Role · employer | Area · commute | Hours · pay | Posted | Fit | Notes |
 |---|---|---|---|---|---|---|
-| 1 | Barista · Insomnia | Rathmines · 10 min walk | 12–16 hrs · €14.50/hr | 2 days ago | Strong | Weekend shifts match your availability. Apply: <ad address> |
+| 1 | Barista · Insomnia | Rathmines · 10 min walk | 12–16 hrs · €14.50/hr | 2 days ago | Strong | Weekend shifts match your availability. Apply via the ad |
 
 Screened out: 7 (3 needed 30+ hrs in term time, 2 were self-employed delivery, 1 commission-only, 1 too far).
 Walk-in options near you: [3–6 businesses with addresses, if found]
 ```
 
-Then ask which numbers to tailor a CV for. Add the chosen jobs to the tracker with status `shortlisted` (`profile-schema.md` §4).
+Then ask which numbers to tailor a CV for. Add the chosen jobs to the tracker with status `shortlisted` (`references/profile-schema.md` §4).
 
 ### Step 7: Tailor the CV
 
@@ -118,20 +118,20 @@ Read `references/cv-ats-guide.md`. For each chosen job:
 
 1. Get the full job description: fetch the ad, or ask the student to paste it if the site blocks fetching. Save it as a text file.
 2. Pull out the must-haves: skills, certificates, availability and experience. Match each one to real evidence in the profile.
-3. Choose the template that fits the student and the role (`cv-ats-guide.md` §2):
+3. Choose the template that fits the student and the role (`references/cv-ats-guide.md` §2):
    - `classic`: has customer-facing experience; the default
    - `skills-first`: experience in another field
    - `first-job`: no paid experience
    - `hospitality`: café, restaurant, bar or hotel roles
    - `care`: healthcare assistant or home care roles
-4. Write the CV content as JSON, starting from `assets/templates/<template>.json`. Write a profile aimed at this role, skills in the ad's own words wherever the student truly has them, and experience bullets chosen and reworded for this job. Include the right-to-work and availability lines, and replace every `XXXX` placeholder with the student's real details from the profile.
+4. Write the CV content as JSON, starting from the matching file in `assets/templates/` (for example `assets/templates/classic.json`). Write a profile aimed at this role, skills in the ad's own words wherever the student truly has them, and experience bullets chosen and reworded for this job. Include the right-to-work and availability lines, and replace every `XXXX` placeholder with the student's real details from the profile.
 5. Build all three outputs, following `references/cv-templates.md` exactly:
    - `Firstname-Lastname-CV-Employer.docx`, using the Word layout specification for the chosen template
    - a PDF converted from that .docx
    - `Firstname-Lastname-CV-Employer.tex`, filled from the LaTeX template. If a LaTeX engine is available, test-compile it and save the result as `...-latex.pdf`.
-6. Run the ATS self-check (`cv-ats-guide.md` §3) on the finished CV against the job ad. Fix structure problems and any leftover placeholders. For missing keywords, add each one only if the student really has that skill or experience. Otherwise, list it as a gap and suggest how to close it (for example, a short HACCP or Manual Handling course).
+6. Run the ATS self-check (`references/cv-ats-guide.md` §3) on the finished CV against the job ad. Fix structure problems and any leftover placeholders. For missing keywords, add each one only if the student really has that skill or experience. Otherwise, list it as a gap and suggest how to close it (for example, a short HACCP or Manual Handling course).
 7. Deliver the files:
-   - the .docx (the best upload for most forms and ATS)
+   - the .docx (the best file for most application forms and ATS)
    - the PDF built from the Word file
    - the .tex file, with its **LaTeX source pasted in a code block** in the reply so the student can copy it into Overleaf
    Add two or three lines on what was tailored, which template you used and why, and the ATS match result. Offer a 120–180 word cover note if the application asks for one.

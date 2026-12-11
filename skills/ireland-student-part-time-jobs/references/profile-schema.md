@@ -31,7 +31,7 @@ Ask for the CV first, then only what the CV didn't answer. Group the questions i
 | IRP card expiry (month/year) | Stamp 2 work rights end when the permission lapses. Warn if it expires within ~2 months. | `permission.irp_expiry` |
 | PPSN status: have one / applied / not yet | Needed to be paid properly. If "not yet", point to the steps in stamp-rules.md. | `permission.ppsn_status` |
 | Hours already worked per week in any current job | The cap covers all jobs combined | `permission.existing_job_hours_per_week` |
-| College, course, NFQ level, course end date | CV education section. Course end affects later options (1G). | `student.college`, `student.course`, `student.course_level`, `student.course_end` |
+| College, course, NFQ level, course end date | CV education section. Course end affects later options (1G). | `college`, `course`, `course_level` and `course_end` (all in `student`) |
 | Experience not on the CV (family business, volunteering, societies) | Students undersell themselves. These often become the strongest bullets. | `experience`, `volunteering` |
 | Certificates: HACCP / food safety, Manual Handling, First Aid, Garda vetting (done or in progress), QQI Level 5 Healthcare, Safe Pass, barista course | Many Irish part-time ads require one of these | `certifications` |
 | Languages and levels (with IELTS/PTE score if they have one) | English level matters. Other languages are a selling point. | `languages` |
@@ -47,7 +47,7 @@ If the student is in a hurry, Round A plus their stamp and CV is enough to run a
 
 ## 2. Profile file format
 
-File name: `<firstname>-job-profile.json`. Dates are `YYYY-MM-DD`, or `YYYY-MM` where only a month is known. Unknown values are `null`, never invented.
+File name: `Firstname-job-profile.json`, using the student's first name. Dates are `YYYY-MM-DD`, or `YYYY-MM` where only a month is known. Unknown values are `null`, never invented.
 
 ```json
 {
@@ -136,7 +136,7 @@ Field notes:
 
 ## 3. Job record format
 
-Use this shape for every job found in a search, whether it's shown in the shortlist or saved in `applications`:
+Use this shape for every job found in a search, whether it's shown in the shortlist or saved in `applications`. Put the ad's web address in `ad_page`, copied exactly from the search result or page where you found it.
 
 ```json
 {
@@ -144,7 +144,7 @@ Use this shape for every job found in a search, whether it's shown in the shortl
   "title": "Barista (Part-time)",
   "employer": "Insomnia Coffee Company",
   "area": "Rathmines, Dublin 6",
-  "link": "<the ad's address, copied from the search result or page>",
+  "ad_page": "",
   "source": "Indeed Ireland via web search",
   "found_on": "2026-12-05",
   "posted": "2 days ago",
@@ -178,7 +178,7 @@ To add a job, append its job record to `applications` with `status: shortlisted`
 
 Each time you open or save a profile, check it by reading the JSON:
 - **Shape:** it parses as JSON and has `student`, `permission`, `preferences`, `experience`, `education` and `applications`.
-- **Needed for the CV:** `student.name`, and an email or phone. If one is missing, ask.
+- **Needed for the CV:** the student's `name` (in `student`), and an email or phone. If one is missing, ask.
 - **Needed for the search:** `student.home_area`, `permission.stamp`, `preferences.job_types` and `preferences.max_travel.minutes`. If one is missing, ask.
 - **IRP expiry:** if `permission.irp_expiry` is in the past or within about 2 months, remind the student once.
 - **Sensitive data:** look for any field or text holding a PPS number (7 digits and 1–2 letters), a passport or IRP number, a date of birth, a street address, nationality or a photo. Remove it, and tell the student in one line why.

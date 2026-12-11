@@ -29,7 +29,7 @@ This summarises guidance from Irish university careers services (TCD, DCU, UCC, 
 
 ## 2. The five templates and how to choose
 
-All five are single-column and ATS-safe, with the same header (name, target title, contact line, right to work, availability). They differ in **section order** (what the recruiter reads first), heading wording and accent colour. Examples with `XXXX` placeholders are in `assets/templates/<name>.json`. The exact layout of each template (colours, fonts, heading names, Word and LaTeX specifications) is in `cv-templates.md`.
+All five are single-column and ATS-safe, with the same header (name, target title, contact line, right to work, availability). They differ in **section order** (what the recruiter reads first), heading wording and accent colour. Examples with `XXXX` placeholders are in `assets/templates/«name».json`. The exact layout of each template (colours, fonts, heading names, Word and LaTeX specifications) is in `cv-templates.md`.
 
 | Template | Section order after the header | Choose it when |
 |---|---|---|
@@ -54,7 +54,7 @@ You handle the content:
 - **Use the ad's exact words** for skills the student genuinely has ("cash handling", not "managed money"). Give both an acronym and its meaning: "HACCP (food safety)".
 - **Put the most relevant material first**: reorder skills and choose bullets for this ad.
 - **Set `target_title` to the employer's own job title** ("Customer Assistant", not "Retail Sales Assistant"). Many ATS match on it.
-- **Upload format:** .docx is the safest. Send a PDF if the ad asks for one or the student prefers it.
+- **File format for applications:** .docx is the safest. Send a PDF if the ad asks for one or the student prefers it.
 - **File name:** `Firstname-Lastname-CV-Employer.docx`.
 - Never send a CV that still has `XXXX` placeholders.
 
@@ -132,8 +132,8 @@ Verbs: served, handled, prepared, restocked, organised, trained, resolved, opene
 ## 7. Outputs: Word, PDF and LaTeX
 
 For every tailored CV, produce all three, following the specifications and LaTeX template in `cv-templates.md`:
-- **.docx**: the file to upload to most application forms and ATS.
-- **.pdf** (from the Word file): for "upload PDF" forms and printing walk-in copies. If you also compile the LaTeX, name that PDF `...-latex.pdf` so it doesn't overwrite the Word-built one.
+- **.docx**: the file most application forms and ATS accept best.
+- **.pdf** (from the Word file): for forms that ask for a PDF, and for printing walk-in copies. If you also compile the LaTeX, name that PDF `...-latex.pdf` so it doesn't overwrite the Word-built one.
 - **.tex (LaTeX source)**: for students who keep their CV in LaTeX or Overleaf. It uses only standard LaTeX packages and builds unchanged in Overleaf with its default settings. Deliver the .tex file **and** paste its source in a code block in the reply, so the student can copy it straight into Overleaf. Skip the paste only if the student says they don't want it.
 
 ## 8. Cover note (when the application asks for one)
