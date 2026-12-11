@@ -9,7 +9,7 @@ Stamp2 JobMate is a Claude plugin for international students in Ireland who want
 - **Checks the work-hour rules.** For Stamp 2, that's 20 hours a week in term and 40 hours a week from 1 June to 30 September and from 15 December to 15 January, across all jobs combined. It also covers Stamp 1G, 2A and 4 and EU/EEA students. It works out the weekly cap week by week for any date range.
 - **Searches for real jobs.** It uses Irish job boards, employer careers pages (about 90 employers across 17 sectors) and local sources by city and area: college job portals and shopping-centre job pages in Dublin, Cork, Galway, Limerick, the South-East and other towns.
 - **Screens and ranks the results.** It removes jobs that break the hour limits, self-employed work (for example, delivery-app riding) and ads with scam red flags, then ranks the rest by fit and commute.
-- **Writes tailored CVs.** There are five Irish-standard templates: Classic, Skills-First, First Job, Hospitality and Care. It includes a keyword checker that compares the CV with the job ad and never adds skills the student doesn't have.
+- **Writes tailored CVs.** There are five Irish-standard templates: Classic, Skills-First, First Job, Hospitality and Care. It includes a keyword checker that compares the CV with the job ad, and it never claims experience the student doesn't have.
 
 ## Example requests
 

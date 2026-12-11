@@ -75,7 +75,7 @@ Indeed's location listings are indexed by search engines and show live jobs in t
 
 | Type | Places to try | Search for |
 |---|---|---|
-| Colleges | University of Galway Career Development Centre; the Students' Union hires part-time staff each year (registered students only); ATU Galway | `University of Galway career development centre`, `University of Galway SU part time staff`, `ATU careers` |
+| Colleges | University of Galway Career Development Centre; the Students' Union hires part-time staff each year (registered students only); ATU Galway | `University of Galway career development centre`, `University of Galway Students' Union part time staff`, `ATU careers` |
 | Shopping centres | Eyre Square Centre, Galway Shopping Centre (Headford Road), Edward Square | `Eyre Square Centre vacancies`, `«centre» jobs` |
 | Local classifieds | Galway Advertiser jobs classifieds | `Galway Advertiser jobs` |
 | Indeed | Galway listings (§2) | `part time student jobs Galway County Galway` |
