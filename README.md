@@ -17,31 +17,21 @@ Stamp2 JobMate is a Claude plugin for international students in Ireland who want
 - "Any new part-time jobs near Cork city for me?" (attach your saved profile file)
 - "Tailor my CV for this Lidl customer assistant ad."
 
-## What's inside
+## What's included
 
-One skill, `skills/ireland-student-part-time-jobs`, contains:
-- the skill's instructions: the step-by-step workflow
-- `references/`: work-permission rules, job sources by city, employers by sector (with the search phrase for each careers page), the CV and ATS guide, CV template specifications (Word layout and LaTeX template), red flags and rights, and the profile format
-- `assets/`: a profile template and five example CVs (JSON) with `XXXX` placeholders
-
-The plugin contains only Markdown, JSON and an icon, with no executable code. Claude creates the documents itself in its own file workspace.
+One skill with the step-by-step workflow, reference notes (work-permission rules, job sources by city, employers by sector, the CV and ATS guide, CV template layouts, red flags and rights, and the profile format), a profile template and five example CVs with `XXXX` placeholders. Everything is Markdown and JSON, plus an icon. Claude creates the documents itself.
 
 ## Data and privacy
 
 - The plugin has **no server of its own** and sends data nowhere except through the tools Claude already has.
-- It uses Claude's **web search and web fetch** to read public job listings and employer careers pages. If the user has connected a job-search connector themselves (such as Indeed), it may send search terms to that service too. Searches contain only job types, areas and dates, **never** the student's name, contact details or CV.
+- It uses Claude's **web search and web fetch** to read public job listings and employer careers pages. If the user's Claude already has a job-search connector (such as Indeed), it may send search terms to that service too. Searches contain only job types, areas and dates, **never** the student's name, contact details or CV.
 - The student's CV and profile are processed in the Claude conversation. Generated files (the profile, CVs) are created in Claude's file workspace and given to the student. The plugin does not store them anywhere else.
 - The skill never asks for or records PPS numbers, passport or IRP numbers, date of birth, full address or photos.
-- The plugin bundles no scripts or programs and makes no network requests of its own.
 
 ## Important
 
 This plugin gives general information based on published Irish rules (Immigration Service Delivery, Revenue, the Workplace Relations Commission), checked December 2026. It is not legal or immigration advice. Students should confirm their own situation with their college's international office or the official sources named in the skill. Job listings come from third-party sites; always check the employer before sharing personal details.
 
-## Support
+## Licence
 
-Report issues or suggest improvements on the Issues tab of this GitHub repository.
-
-## License
-
-MIT. See `LICENSE`.
+MIT.
